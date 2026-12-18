@@ -5,6 +5,7 @@ requires-python = ">=3.12,<3.13"
 dependencies = ["ray==2.61.0"]
 
 [project.optional-dependencies]
+data = ["ray[data]==2.61.0"]
 video = ["mcap>=1.2,<2"]
 workshop = ["ray[data,train,serve,default]==2.61.0", "torch>=2.8,<3"]
 

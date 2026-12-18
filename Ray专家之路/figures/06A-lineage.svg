@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="498" viewBox="0 0 900 498" role="img" aria-labelledby="title desc">
+<title id="title">从两份采集到四路精标，哪一步改变行数？</title>
+<desc id="desc">每份采集用 flat_map 展开两路视频。两个 map_batches 分别追加粗标、精标地址，结果共四行。</desc>
+<!-- 箭头表示图中标注的调用、依赖或资源关系。 -->
+<defs><marker id="a07766c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#07766c"/></marker>
+<marker id="a245891" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#245891"/></marker>
+<marker id="a455e72" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#455e72"/></marker>
+<marker id="a9d511d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9d511d"/></marker></defs>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="900" height="498" rx="16" fill="#f6f9fb" stroke="none"/>
+<text x="28" y="36" fill="#07766c" text-anchor="start" font-size="16" font-weight="700">06A   /   01    一行的生命周期</text>
+<text x="28" y="78" fill="#142f45" text-anchor="start" font-size="26" font-weight="700">从两份采集到四路精标，哪一步改变行数？</text>
+<text x="111" y="123" fill="#455e72" text-anchor="middle" font-size="17" font-weight="600">输入</text>
+<text x="111" y="153" fill="#142f45" text-anchor="middle" font-size="20" font-weight="700">2 份 MCAP</text>
+<text x="320.5" y="123" fill="#455e72" text-anchor="middle" font-size="17" font-weight="600">flat_map</text>
+<text x="320.5" y="153" fill="#142f45" text-anchor="middle" font-size="20" font-weight="700">4 路 MP4</text>
+<text x="542" y="123" fill="#455e72" text-anchor="middle" font-size="17" font-weight="600">map_batches</text>
+<text x="542" y="153" fill="#142f45" text-anchor="middle" font-size="20" font-weight="700">4 份粗标</text>
+<text x="777" y="123" fill="#455e72" text-anchor="middle" font-size="17" font-weight="600">map_batches</text>
+<text x="777" y="153" fill="#142f45" text-anchor="middle" font-size="20" font-weight="700">4 份精标</text>
+<rect x="32" y="174" width="158" height="101" rx="10" fill="#142f45" stroke="none"/>
+<text x="111" y="217" fill="#fff" text-anchor="middle" font-size="19" font-weight="650">run_0042</text>
+<text x="111" y="246" fill="#e7eff5" text-anchor="middle" font-size="16" font-weight="500">两路相机</text>
+<path d="M190 224 H214 V196 H237" fill="none" stroke="#07766c" stroke-width="2" marker-end="url(#a07766c)" />
+<path d="M214 224 V253 H237" fill="none" stroke="#07766c" stroke-width="2" marker-end="url(#a07766c)" />
+<rect x="240" y="174" width="161" height="44" rx="10" fill="#d9f1eb" stroke="none"/>
+<text x="320" y="203" fill="#07766c" text-anchor="middle" font-size="18" font-weight="650">42 / front</text>
+<path d="M401 196 H458" fill="none" stroke="#9d511d" stroke-width="2" marker-end="url(#a9d511d)" />
+<rect x="461" y="174" width="162" height="44" rx="10" fill="#ffeedb" stroke="none"/>
+<text x="542" y="203" fill="#9d511d" text-anchor="middle" font-size="17" font-weight="650">追加粗标地址</text>
+<path d="M623 196 H683" fill="none" stroke="#245891" stroke-width="2" marker-end="url(#a245891)" />
+<rect x="686" y="174" width="182" height="44" rx="10" fill="#e2edfb" stroke="none"/>
+<text x="777" y="203" fill="#245891" text-anchor="middle" font-size="17" font-weight="650">原片 + 对应粗标</text>
+<rect x="240" y="231" width="161" height="44" rx="10" fill="#d9f1eb" stroke="none"/>
+<text x="320" y="260" fill="#07766c" text-anchor="middle" font-size="18" font-weight="650">42 / wrist</text>
+<path d="M401 253 H458" fill="none" stroke="#9d511d" stroke-width="2" marker-end="url(#a9d511d)" />
+<rect x="461" y="231" width="162" height="44" rx="10" fill="#ffeedb" stroke="none"/>
+<text x="542" y="260" fill="#9d511d" text-anchor="middle" font-size="17" font-weight="650">追加粗标地址</text>
+<path d="M623 253 H683" fill="none" stroke="#245891" stroke-width="2" marker-end="url(#a245891)" />
+<rect x="686" y="231" width="182" height="44" rx="10" fill="#e2edfb" stroke="none"/>
+<text x="777" y="260" fill="#245891" text-anchor="middle" font-size="17" font-weight="650">原片 + 对应粗标</text>
+<rect x="32" y="293" width="158" height="101" rx="10" fill="#142f45" stroke="none"/>
+<text x="111" y="336" fill="#fff" text-anchor="middle" font-size="19" font-weight="650">run_0043</text>
+<text x="111" y="365" fill="#e7eff5" text-anchor="middle" font-size="16" font-weight="500">两路相机</text>
+<path d="M190 343 H214 V315 H237" fill="none" stroke="#07766c" stroke-width="2" marker-end="url(#a07766c)" />
+<path d="M214 343 V372 H237" fill="none" stroke="#07766c" stroke-width="2" marker-end="url(#a07766c)" />
+<rect x="240" y="293" width="161" height="44" rx="10" fill="#d9f1eb" stroke="none"/>
+<text x="320" y="322" fill="#07766c" text-anchor="middle" font-size="18" font-weight="650">43 / front</text>
+<path d="M401 315 H458" fill="none" stroke="#9d511d" stroke-width="2" marker-end="url(#a9d511d)" />
+<rect x="461" y="293" width="162" height="44" rx="10" fill="#ffeedb" stroke="none"/>
+<text x="542" y="322" fill="#9d511d" text-anchor="middle" font-size="17" font-weight="650">追加粗标地址</text>
+<path d="M623 315 H683" fill="none" stroke="#245891" stroke-width="2" marker-end="url(#a245891)" />
+<rect x="686" y="293" width="182" height="44" rx="10" fill="#e2edfb" stroke="none"/>
+<text x="777" y="322" fill="#245891" text-anchor="middle" font-size="17" font-weight="650">原片 + 对应粗标</text>
+<rect x="240" y="350" width="161" height="44" rx="10" fill="#d9f1eb" stroke="none"/>
+<text x="320" y="379" fill="#07766c" text-anchor="middle" font-size="18" font-weight="650">43 / wrist</text>
+<path d="M401 372 H458" fill="none" stroke="#9d511d" stroke-width="2" marker-end="url(#a9d511d)" />
+<rect x="461" y="350" width="162" height="44" rx="10" fill="#ffeedb" stroke="none"/>
+<text x="542" y="379" fill="#9d511d" text-anchor="middle" font-size="17" font-weight="650">追加粗标地址</text>
+<path d="M623 372 H683" fill="none" stroke="#245891" stroke-width="2" marker-end="url(#a245891)" />
+<rect x="686" y="350" width="182" height="44" rx="10" fill="#e2edfb" stroke="none"/>
+<text x="777" y="379" fill="#245891" text-anchor="middle" font-size="17" font-weight="650">原片 + 对应粗标</text>
+<rect x="32" y="418" width="836" height="57" rx="10" fill="#fff" stroke="#cfdce5"/>
+<text x="450" y="453" fill="#142f45" text-anchor="middle" font-size="17" font-weight="600">每一行都带着 video_id 和 video_uri 往下走。批次可以重组，原片与粗标始终同一行。</text>
+</g>
+</svg>

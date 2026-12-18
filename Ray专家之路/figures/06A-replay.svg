@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="501" viewBox="0 0 900 501" role="img" aria-labelledby="title desc">
+<title id="title">只补第 42 份腕部视频，哪些工作可以跳过？</title>
+<desc id="desc">四路原片和粗标已发布，只有第42份腕部精标失败。补跑只使用这一路的原片与粗标。</desc>
+<!-- 箭头表示图中标注的调用、依赖或资源关系。 -->
+<defs><marker id="a07766c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#07766c"/></marker>
+<marker id="a245891" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#245891"/></marker>
+<marker id="a455e72" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#455e72"/></marker>
+<marker id="a9d511d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9d511d"/></marker></defs>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="900" height="501" rx="16" fill="#f6f9fb" stroke="none"/>
+<text x="28" y="36" fill="#07766c" text-anchor="start" font-size="16" font-weight="700">06A   /   04    失败恢复</text>
+<text x="28" y="78" fill="#142f45" text-anchor="start" font-size="26" font-weight="700">只补第 42 份腕部视频，哪些工作可以跳过？</text>
+<text x="131" y="127" fill="#455e72" text-anchor="middle" font-size="18" font-weight="650">video_id</text>
+<text x="343" y="127" fill="#455e72" text-anchor="middle" font-size="18" font-weight="650">原始 MP4</text>
+<text x="555" y="127" fill="#455e72" text-anchor="middle" font-size="18" font-weight="650">粗标 v3</text>
+<text x="767" y="127" fill="#455e72" text-anchor="middle" font-size="18" font-weight="650">精标 v2</text>
+<rect x="29" y="142" width="204" height="44" rx="6" fill="#fff" stroke="#cfdce5"/>
+<text x="131" y="171" fill="#142f45" text-anchor="middle" font-size="17" font-weight="650">42 / front</text>
+<rect x="241" y="142" width="204" height="44" rx="6" fill="#d9f1eb" stroke="none"/>
+<text x="343" y="171" fill="#07766c" text-anchor="middle" font-size="17" font-weight="650">已就绪</text>
+<rect x="453" y="142" width="204" height="44" rx="6" fill="#d9f1eb" stroke="none"/>
+<text x="555" y="171" fill="#07766c" text-anchor="middle" font-size="17" font-weight="650">已就绪</text>
+<rect x="665" y="142" width="204" height="44" rx="6" fill="#d9f1eb" stroke="none"/>
+<text x="767" y="171" fill="#07766c" text-anchor="middle" font-size="17" font-weight="650">已就绪</text>
+<rect x="29" y="194" width="204" height="44" rx="6" fill="#fff" stroke="#cfdce5"/>
+<text x="131" y="223" fill="#142f45" text-anchor="middle" font-size="17" font-weight="650">42 / wrist</text>
+<rect x="241" y="194" width="204" height="44" rx="6" fill="#d9f1eb" stroke="none"/>
+<text x="343" y="223" fill="#07766c" text-anchor="middle" font-size="17" font-weight="650">已就绪</text>
+<rect x="453" y="194" width="204" height="44" rx="6" fill="#d9f1eb" stroke="none"/>
+<text x="555" y="223" fill="#07766c" text-anchor="middle" font-size="17" font-weight="650">已就绪</text>
+<rect x="665" y="194" width="204" height="44" rx="6" fill="#ffeedb" stroke="none"/>
+<text x="767" y="223" fill="#9d511d" text-anchor="middle" font-size="17" font-weight="650">待补</text>
+<rect x="29" y="246" width="204" height="44" rx="6" fill="#fff" stroke="#cfdce5"/>
+<text x="131" y="275" fill="#142f45" text-anchor="middle" font-size="17" font-weight="650">43 / front</text>
+<rect x="241" y="246" width="204" height="44" rx="6" fill="#d9f1eb" stroke="none"/>
+<text x="343" y="275" fill="#07766c" text-anchor="middle" font-size="17" font-weight="650">已就绪</text>
+<rect x="453" y="246" width="204" height="44" rx="6" fill="#d9f1eb" stroke="none"/>
+<text x="555" y="275" fill="#07766c" text-anchor="middle" font-size="17" font-weight="650">已就绪</text>
+<rect x="665" y="246" width="204" height="44" rx="6" fill="#d9f1eb" stroke="none"/>
+<text x="767" y="275" fill="#07766c" text-anchor="middle" font-size="17" font-weight="650">已就绪</text>
+<rect x="29" y="298" width="204" height="44" rx="6" fill="#fff" stroke="#cfdce5"/>
+<text x="131" y="327" fill="#142f45" text-anchor="middle" font-size="17" font-weight="650">43 / wrist</text>
+<rect x="241" y="298" width="204" height="44" rx="6" fill="#d9f1eb" stroke="none"/>
+<text x="343" y="327" fill="#07766c" text-anchor="middle" font-size="17" font-weight="650">已就绪</text>
+<rect x="453" y="298" width="204" height="44" rx="6" fill="#d9f1eb" stroke="none"/>
+<text x="555" y="327" fill="#07766c" text-anchor="middle" font-size="17" font-weight="650">已就绪</text>
+<rect x="665" y="298" width="204" height="44" rx="6" fill="#d9f1eb" stroke="none"/>
+<text x="767" y="327" fill="#07766c" text-anchor="middle" font-size="17" font-weight="650">已就绪</text>
+<path d="M343 238 V242 H237 V377 H285 V388" fill="none" stroke="#07766c" stroke-width="2" marker-end="url(#a07766c)" stroke-dasharray="6 5"/>
+<path d="M555 238 V242 H449 V363 H389 V388" fill="none" stroke="#9d511d" stroke-width="2" marker-end="url(#a9d511d)" stroke-dasharray="6 5"/>
+<path d="M869 216 h13 V429 H859" fill="none" stroke="#9d511d" stroke-width="2" marker-end="url(#a9d511d)" stroke-dasharray="6 5"/>
+<rect x="34" y="392" width="398" height="76" rx="10" fill="#e7eff5" stroke="none"/>
+<text x="233" y="422" fill="#142f45" text-anchor="middle" font-size="20" font-weight="700">读取腕部原片 + 已发布粗标</text>
+<text x="233" y="449" fill="#142f45" text-anchor="middle" font-size="16" font-weight="500">按同一 video_id 核对两个版本</text>
+<path d="M435 430 H484" fill="none" stroke="#245891" stroke-width="2" marker-end="url(#a245891)" />
+<rect x="490" y="392" width="366" height="76" rx="10" fill="#245891" stroke="none"/>
+<text x="673" y="422" fill="#fff" text-anchor="middle" font-size="20" font-weight="700">仅重跑这一路的模型 2</text>
+<text x="673" y="449" fill="#fff" text-anchor="middle" font-size="16" font-weight="500">写新结果，核对后更新发布记录</text>
+</g>
+</svg>

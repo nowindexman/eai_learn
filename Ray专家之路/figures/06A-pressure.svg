@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="465" viewBox="0 0 900 465" role="img" aria-labelledby="title desc">
+<title id="title">精标变慢，等待会发生在哪里？</title>
+<desc id="desc">转码每分钟20份，粗标可处理30份，精标只能处理12份。无限流时每分钟多出8份。</desc>
+<!-- 箭头表示图中标注的调用、依赖或资源关系。 -->
+<defs><marker id="a07766c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#07766c"/></marker>
+<marker id="a245891" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#245891"/></marker>
+<marker id="a455e72" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#455e72"/></marker>
+<marker id="a9d511d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9d511d"/></marker></defs>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="900" height="465" rx="16" fill="#f6f9fb" stroke="none"/>
+<text x="28" y="36" fill="#07766c" text-anchor="start" font-size="16" font-weight="700">06A   /   03    流水线与背压</text>
+<text x="28" y="78" fill="#142f45" text-anchor="start" font-size="26" font-weight="700">精标变慢，等待会发生在哪里？</text>
+<text x="30" y="116" fill="#455e72" text-anchor="start" font-size="17" font-weight="500">以下是无流控时的稳态推演，单位统一为每分钟处理的双视角采集份数。</text>
+<rect x="30" y="149" width="195" height="76" rx="10" fill="#07766c" stroke="none"/>
+<text x="127.5" y="179" fill="#fff" text-anchor="middle" font-size="20" font-weight="700">CPU 转码</text>
+<text x="127.5" y="206" fill="#fff" text-anchor="middle" font-size="16" font-weight="500">每分钟产出 20 份</text>
+<rect x="310" y="149" width="210" height="76" rx="10" fill="#9d511d" stroke="none"/>
+<text x="415" y="179" fill="#fff" text-anchor="middle" font-size="20" font-weight="700">模型 1 · 粗标</text>
+<text x="415" y="206" fill="#fff" text-anchor="middle" font-size="16" font-weight="500">上限 30，实际 20</text>
+<rect x="649" y="149" width="220" height="76" rx="10" fill="#245891" stroke="none"/>
+<text x="759" y="179" fill="#fff" text-anchor="middle" font-size="20" font-weight="700">模型 2 · 精标</text>
+<text x="759" y="206" fill="#fff" text-anchor="middle" font-size="16" font-weight="500">每分钟完成 12 份</text>
+<path d="M226 189 H306" fill="none" stroke="#455e72" stroke-width="2" marker-end="url(#a455e72)" />
+<text x="267" y="175" fill="#455e72" text-anchor="middle" font-size="16" font-weight="650">20</text>
+<path d="M522 189 H645" fill="none" stroke="#455e72" stroke-width="2" marker-end="url(#a455e72)" />
+<text x="584" y="175" fill="#455e72" text-anchor="middle" font-size="16" font-weight="650">20 份就绪</text>
+<rect x="32" y="253" width="836" height="81" rx="10" fill="#fff" stroke="#cfdce5"/>
+<text x="47" y="285" fill="#142f45" text-anchor="start" font-size="17" font-weight="600">每分钟多出</text>
+<text x="47" y="315" fill="#9d511d" text-anchor="start" font-size="18" font-weight="700">8 份待精标</text>
+<rect x="197" y="268" width="27" height="26" rx="5" fill="#245891" stroke="#245891"/>
+<rect x="229" y="268" width="27" height="26" rx="5" fill="#245891" stroke="#245891"/>
+<rect x="261" y="268" width="27" height="26" rx="5" fill="#245891" stroke="#245891"/>
+<rect x="293" y="268" width="27" height="26" rx="5" fill="#245891" stroke="#245891"/>
+<rect x="325" y="268" width="27" height="26" rx="5" fill="#245891" stroke="#245891"/>
+<rect x="357" y="268" width="27" height="26" rx="5" fill="#245891" stroke="#245891"/>
+<rect x="389" y="268" width="27" height="26" rx="5" fill="#245891" stroke="#245891"/>
+<rect x="421" y="268" width="27" height="26" rx="5" fill="#245891" stroke="#245891"/>
+<rect x="453" y="268" width="27" height="26" rx="5" fill="#245891" stroke="#245891"/>
+<rect x="485" y="268" width="27" height="26" rx="5" fill="#245891" stroke="#245891"/>
+<rect x="517" y="268" width="27" height="26" rx="5" fill="#245891" stroke="#245891"/>
+<rect x="549" y="268" width="27" height="26" rx="5" fill="#245891" stroke="#245891"/>
+<rect x="581" y="268" width="27" height="26" rx="5" fill="#ffeedb" stroke="#9d511d"/>
+<rect x="613" y="268" width="27" height="26" rx="5" fill="#ffeedb" stroke="#9d511d"/>
+<rect x="645" y="268" width="27" height="26" rx="5" fill="#ffeedb" stroke="#9d511d"/>
+<rect x="677" y="268" width="27" height="26" rx="5" fill="#ffeedb" stroke="#9d511d"/>
+<rect x="709" y="268" width="27" height="26" rx="5" fill="#ffeedb" stroke="#9d511d"/>
+<rect x="741" y="268" width="27" height="26" rx="5" fill="#ffeedb" stroke="#9d511d"/>
+<rect x="773" y="268" width="27" height="26" rx="5" fill="#ffeedb" stroke="#9d511d"/>
+<rect x="805" y="268" width="27" height="26" rx="5" fill="#ffeedb" stroke="#9d511d"/>
+<text x="384" y="318" fill="#245891" text-anchor="middle" font-size="16" font-weight="650">12 份已处理</text>
+<text x="705" y="318" fill="#9d511d" text-anchor="middle" font-size="16" font-weight="650">8 份等待</text>
+<path d="M765 341 V365 H128 V341" fill="none" stroke="#455e72" stroke-width="2" marker-end="url(#a455e72)" stroke-dasharray="6 5"/>
+<rect x="314" y="351" width="248" height="28" rx="10" fill="#f6f9fb" stroke="none"/>
+<text x="438" y="371" fill="#455e72" text-anchor="middle" font-size="16" font-weight="650">背压可减慢上游任务提交</text>
+<text x="31" y="411" fill="#142f45" text-anchor="start" font-size="19" font-weight="700">Ray Data 关注运行时的资源与缓冲。</text>
+<text x="31" y="439" fill="#455e72" text-anchor="start" font-size="17" font-weight="500">如果两阶段由独立作业通过外部存储交接，还要单独限制待处理清单和磁盘用量。</text>
+</g>
+</svg>

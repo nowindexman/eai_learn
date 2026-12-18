@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="463" viewBox="0 0 900 463" role="img" aria-labelledby="title desc">
+<title id="title">8 行、2 个数据块、4 次批函数调用</title>
+<desc id="desc">每行是一路视频，四行一块，每块一个任务。一个任务可以调用两次每批处理两行的函数。</desc>
+<!-- 箭头表示图中标注的调用、依赖或资源关系。 -->
+<defs><marker id="a07766c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#07766c"/></marker>
+<marker id="a245891" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#245891"/></marker>
+<marker id="a455e72" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#455e72"/></marker>
+<marker id="a9d511d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9d511d"/></marker></defs>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="900" height="463" rx="16" fill="#f6f9fb" stroke="none"/>
+<text x="28" y="36" fill="#07766c" text-anchor="start" font-size="16" font-weight="700">06A   /   02    执行粒度</text>
+<text x="28" y="78" fill="#142f45" text-anchor="start" font-size="26" font-weight="700">8 行、2 个数据块、4 次批函数调用</text>
+<text x="30" y="115" fill="#455e72" text-anchor="start" font-size="17" font-weight="500">示意一种执行方式，假设每个块交给一个任务，batch_size = 2。</text>
+<rect x="30" y="145" width="408" height="226" rx="10" fill="#fff" stroke="#cfdce5"/>
+<text x="234" y="178" fill="#07766c" text-anchor="middle" font-size="20" font-weight="700">Block A   ·   4 行</text>
+<rect x="46" y="192" width="88" height="38" rx="10" fill="#d9f1eb" stroke="none"/>
+<text x="90" y="217" fill="#07766c" text-anchor="middle" font-size="16" font-weight="600">视频 1</text>
+<rect x="142" y="192" width="88" height="38" rx="10" fill="#d9f1eb" stroke="none"/>
+<text x="186" y="217" fill="#07766c" text-anchor="middle" font-size="16" font-weight="600">视频 2</text>
+<rect x="238" y="192" width="88" height="38" rx="10" fill="#d9f1eb" stroke="none"/>
+<text x="282" y="217" fill="#07766c" text-anchor="middle" font-size="16" font-weight="600">视频 3</text>
+<rect x="334" y="192" width="88" height="38" rx="10" fill="#d9f1eb" stroke="none"/>
+<text x="378" y="217" fill="#07766c" text-anchor="middle" font-size="16" font-weight="600">视频 4</text>
+<path d="M90 234 v12 h96 v-12" fill="none" stroke="#07766c" stroke-width="2" />
+<path d="M138 246v17" fill="none" stroke="#07766c" stroke-width="2" marker-end="url(#a07766c)" />
+<rect x="46" y="266" width="184" height="47" rx="10" fill="#07766c" stroke="none"/>
+<text x="138" y="296" fill="#fff" text-anchor="middle" font-size="17" font-weight="650">批函数调用 1</text>
+<path d="M282 234 v12 h96 v-12" fill="none" stroke="#07766c" stroke-width="2" />
+<path d="M330 246v17" fill="none" stroke="#07766c" stroke-width="2" marker-end="url(#a07766c)" />
+<rect x="238" y="266" width="184" height="47" rx="10" fill="#07766c" stroke="none"/>
+<text x="330" y="296" fill="#fff" text-anchor="middle" font-size="17" font-weight="650">批函数调用 2</text>
+<text x="234" y="349" fill="#142f45" text-anchor="middle" font-size="17" font-weight="600">同一个 Task 内处理两批</text>
+<rect x="460" y="145" width="408" height="226" rx="10" fill="#fff" stroke="#cfdce5"/>
+<text x="664" y="178" fill="#245891" text-anchor="middle" font-size="20" font-weight="700">Block B   ·   4 行</text>
+<rect x="476" y="192" width="88" height="38" rx="10" fill="#e2edfb" stroke="none"/>
+<text x="520" y="217" fill="#245891" text-anchor="middle" font-size="16" font-weight="600">视频 5</text>
+<rect x="572" y="192" width="88" height="38" rx="10" fill="#e2edfb" stroke="none"/>
+<text x="616" y="217" fill="#245891" text-anchor="middle" font-size="16" font-weight="600">视频 6</text>
+<rect x="668" y="192" width="88" height="38" rx="10" fill="#e2edfb" stroke="none"/>
+<text x="712" y="217" fill="#245891" text-anchor="middle" font-size="16" font-weight="600">视频 7</text>
+<rect x="764" y="192" width="88" height="38" rx="10" fill="#e2edfb" stroke="none"/>
+<text x="808" y="217" fill="#245891" text-anchor="middle" font-size="16" font-weight="600">视频 8</text>
+<path d="M520 234 v12 h96 v-12" fill="none" stroke="#245891" stroke-width="2" />
+<path d="M568 246v17" fill="none" stroke="#245891" stroke-width="2" marker-end="url(#a245891)" />
+<rect x="476" y="266" width="184" height="47" rx="10" fill="#245891" stroke="none"/>
+<text x="568" y="296" fill="#fff" text-anchor="middle" font-size="17" font-weight="650">批函数调用 3</text>
+<path d="M712 234 v12 h96 v-12" fill="none" stroke="#245891" stroke-width="2" />
+<path d="M760 246v17" fill="none" stroke="#245891" stroke-width="2" marker-end="url(#a245891)" />
+<rect x="668" y="266" width="184" height="47" rx="10" fill="#245891" stroke="none"/>
+<text x="760" y="296" fill="#fff" text-anchor="middle" font-size="17" font-weight="650">批函数调用 4</text>
+<text x="664" y="349" fill="#142f45" text-anchor="middle" font-size="17" font-weight="600">同一个 Task 内处理两批</text>
+<text x="30" y="412" fill="#142f45" text-anchor="start" font-size="19" font-weight="650">batch_size 改成 1 时，函数会被调用更多次。</text>
+<text x="30" y="441" fill="#455e72" text-anchor="start" font-size="17" font-weight="500">能否同时执行更多任务，还取决于块、算子、可用资源和池大小。</text>
+</g>
+</svg>

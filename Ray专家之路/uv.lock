@@ -1101,6 +1101,9 @@ dependencies = [
 ]
 
 [package.optional-dependencies]
+data = [
+    { name = "ray", extra = ["data"] },
+]
 video = [
     { name = "mcap" },
 ]
@@ -1114,11 +1117,12 @@ workshop = [
 requires-dist = [
     { name = "mcap", marker = "extra == 'video'", specifier = ">=1.2,<2" },
     { name = "ray", specifier = "==2.61.0" },
+    { name = "ray", extras = ["data"], marker = "extra == 'data'", specifier = "==2.61.0" },
     { name = "ray", extras = ["data", "train", "serve", "default"], marker = "extra == 'workshop'", specifier = "==2.61.0" },
     { name = "torch", marker = "sys_platform == 'linux' and extra == 'workshop'", specifier = ">=2.8,<3", index = "https://download.pytorch.org/whl/cpu" },
     { name = "torch", marker = "sys_platform != 'linux' and extra == 'workshop'", specifier = ">=2.8,<3" },
 ]
-provides-extras = ["video", "workshop"]
+provides-extras = ["data", "video", "workshop"]
 
 [[package]]
 name = "ray-haproxy"
