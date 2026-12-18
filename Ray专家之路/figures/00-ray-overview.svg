@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1000" viewBox="0 0 900 1000" role="img" aria-labelledby="title desc">
+<title id="title">Ray 全景图，从机器人采集到视频语义标注</title>
+<desc id="desc">离线作业由 Driver 协调，CPU 任务生成 MP4，GPU Actor 读取并标注视频。五个上层库建立在 Ray Core 上。集群有一个 Head 和两个示例 Worker 节点，文件保存在共享持久存储。</desc>
+<!-- 图中所有文字与几何标记均使用本地矢量元素。 -->
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="900" height="1000" rx="16" fill="#f6f9fb" stroke="none"/>
+<text x="30" y="38" fill="#07766c" font-size="16" font-weight="700" text-anchor="start">00   /   RAY 全景图</text>
+<text x="30" y="78" fill="#132f43" font-size="27" font-weight="700" text-anchor="start">从机器人采集到视频语义标注</text>
+<path d="M30 97 L870 97" stroke="#d4dee6" stroke-width="1.6" />
+<text x="30" y="130" fill="#132f43" font-size="20" font-weight="700" text-anchor="start">01    应用 · 一次离线标注作业</text>
+<text x="870" y="130" fill="#475e72" font-size="16" font-weight="500" text-anchor="end">Driver 读取清单，提交工作，汇总进度</text>
+<rect x="30" y="150" width="142" height="76" rx="9" fill="#e8eff4" stroke="none"/>
+<text x="101" y="180" fill="#132f43" font-size="19" font-weight="700" text-anchor="middle">MCAP</text>
+<text x="101" y="207" fill="#132f43" font-size="16" font-weight="500" text-anchor="middle">相机消息</text>
+<rect x="196" y="150" width="194" height="76" rx="9" fill="#07766c" stroke="none"/>
+<text x="293" y="180" fill="#fff" font-size="19" font-weight="700" text-anchor="middle">CPU Task</text>
+<text x="293" y="207" fill="#fff" font-size="16" font-weight="500" text-anchor="middle">按相机生成 MP4</text>
+<rect x="510" y="150" width="204" height="76" rx="9" fill="#245891" stroke="none"/>
+<text x="612" y="180" fill="#fff" font-size="19" font-weight="700" text-anchor="middle">GPU Actor</text>
+<text x="612" y="207" fill="#fff" font-size="16" font-weight="500" text-anchor="middle">复用视频大模型</text>
+<rect x="738" y="150" width="132" height="76" rx="9" fill="#e8eff4" stroke="none"/>
+<text x="804" y="180" fill="#132f43" font-size="19" font-weight="700" text-anchor="middle">标注结果</text>
+<text x="804" y="207" fill="#132f43" font-size="16" font-weight="500" text-anchor="middle">动作与时间段</text>
+<path d="M173 188 L190 188" stroke="#475e72" stroke-width="1.6" />
+<path d="M188 182 l9 6 -9 6 Z" fill="#475e72"/>
+<path d="M393 188 L500 188" stroke="#475e72" stroke-width="1.6" />
+<path d="M498 182 l9 6 -9 6 Z" fill="#475e72"/>
+<text x="450" y="175" fill="#475e72" font-size="16" font-weight="600" text-anchor="middle">视频地址等</text>
+<path d="M716 188 L732 188" stroke="#475e72" stroke-width="1.6" />
+<path d="M730 182 l9 6 -9 6 Z" fill="#475e72"/>
+<text x="30" y="273" fill="#132f43" font-size="20" font-weight="700" text-anchor="start">02    编程接口 · 两种写法</text>
+<text x="870" y="273" fill="#475e72" font-size="16" font-weight="500" text-anchor="end">可直接调用 Core，也可按需选用上层库</text>
+<rect x="30" y="291" width="160" height="76" rx="9" fill="#d8eee9" stroke="none"/>
+<text x="110" y="321" fill="#07766c" font-size="19" font-weight="700" text-anchor="middle">Ray Data</text>
+<text x="110" y="348" fill="#07766c" font-size="16" font-weight="500" text-anchor="middle">数据与批推理</text>
+<rect x="200" y="291" width="160" height="76" rx="9" fill="#fff" stroke="none"/>
+<text x="280" y="321" fill="#132f43" font-size="19" font-weight="700" text-anchor="middle">Ray Train</text>
+<text x="280" y="348" fill="#132f43" font-size="16" font-weight="500" text-anchor="middle">分布式训练</text>
+<rect x="370" y="291" width="160" height="76" rx="9" fill="#fff" stroke="none"/>
+<text x="450" y="321" fill="#132f43" font-size="19" font-weight="700" text-anchor="middle">Ray Tune</text>
+<text x="450" y="348" fill="#132f43" font-size="16" font-weight="500" text-anchor="middle">超参数搜索</text>
+<rect x="540" y="291" width="160" height="76" rx="9" fill="#fff" stroke="none"/>
+<text x="620" y="321" fill="#132f43" font-size="19" font-weight="700" text-anchor="middle">Ray Serve</text>
+<text x="620" y="348" fill="#132f43" font-size="16" font-weight="500" text-anchor="middle">在线服务</text>
+<rect x="710" y="291" width="160" height="76" rx="9" fill="#fff" stroke="none"/>
+<text x="790" y="321" fill="#132f43" font-size="19" font-weight="700" text-anchor="middle">RLlib</text>
+<text x="790" y="348" fill="#132f43" font-size="16" font-weight="500" text-anchor="middle">强化学习</text>
+<path d="M450 370 L450 383" stroke="#475e72" stroke-width="1.6" />
+<path d="M444 380 l6 7 6 -7 Z" fill="#475e72"/>
+<rect x="30" y="391" width="840" height="98" rx="11" fill="#132f43" stroke="none"/>
+<text x="52" y="424" fill="#fff" font-size="22" font-weight="700" text-anchor="start">Ray Core</text>
+<text x="177" y="424" fill="#c8dfed" font-size="17" font-weight="500" text-anchor="start">上层库共用的分布式运行时</text>
+<text x="52" y="464" fill="#fff" font-size="18" font-weight="600" text-anchor="start">Task 任务</text>
+<text x="194" y="464" fill="#fff" font-size="18" font-weight="600" text-anchor="start">Actor 实例</text>
+<text x="357" y="464" fill="#fff" font-size="18" font-weight="600" text-anchor="start">ObjectRef 引用</text>
+<text x="572" y="464" fill="#fff" font-size="18" font-weight="600" text-anchor="start">资源调度</text>
+<text x="738" y="464" fill="#fff" font-size="18" font-weight="600" text-anchor="start">放置组</text>
+<text x="30" y="534" fill="#132f43" font-size="20" font-weight="700" text-anchor="start">03    Ray 集群 · 进程实际在哪里运行</text>
+<text x="870" y="534" fill="#475e72" font-size="16" font-weight="500" text-anchor="end">示例布局 · 一个 Head，两个 Worker 节点</text>
+<rect x="30" y="554" width="268" height="170" rx="9" fill="#fff" stroke="#d4dee6"/>
+<rect x="38" y="562" width="252" height="38" rx="7" fill="#475e72" stroke="none"/>
+<text x="164" y="588" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">Head 节点</text>
+<text x="164" y="634" fill="#475e72" font-size="19" font-weight="650" text-anchor="middle">GCS  ·  Dashboard</text>
+<text x="164" y="661" fill="#475e72" font-size="16" font-weight="500" text-anchor="middle">集群元数据与观测入口</text>
+<rect x="39" y="675" width="250" height="38" rx="6" fill="#e8eff4" stroke="none"/>
+<text x="164" y="700" fill="#132f43" font-size="16" font-weight="550" text-anchor="middle">raylet  +  对象存储</text>
+<rect x="316" y="554" width="268" height="170" rx="9" fill="#fff" stroke="#d4dee6"/>
+<rect x="324" y="562" width="252" height="38" rx="7" fill="#07766c" stroke="none"/>
+<text x="450" y="588" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">CPU Worker 节点</text>
+<text x="450" y="634" fill="#07766c" font-size="19" font-weight="650" text-anchor="middle">普通 Worker 进程</text>
+<text x="450" y="661" fill="#475e72" font-size="16" font-weight="500" text-anchor="middle">解析消息、处理视频帧</text>
+<rect x="325" y="675" width="250" height="38" rx="6" fill="#e8eff4" stroke="none"/>
+<text x="450" y="700" fill="#132f43" font-size="16" font-weight="550" text-anchor="middle">raylet  +  对象存储</text>
+<rect x="602" y="554" width="268" height="170" rx="9" fill="#fff" stroke="#d4dee6"/>
+<rect x="610" y="562" width="252" height="38" rx="7" fill="#245891" stroke="none"/>
+<text x="736" y="588" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">GPU Worker 节点</text>
+<text x="736" y="634" fill="#245891" font-size="19" font-weight="650" text-anchor="middle">Actor 专属进程</text>
+<text x="736" y="661" fill="#475e72" font-size="16" font-weight="500" text-anchor="middle">读取 MP4、运行模型</text>
+<rect x="611" y="675" width="250" height="38" rx="6" fill="#e8eff4" stroke="none"/>
+<text x="736" y="700" fill="#132f43" font-size="16" font-weight="550" text-anchor="middle">raylet  +  对象存储</text>
+<text x="30" y="770" fill="#132f43" font-size="20" font-weight="700" text-anchor="start">04    部署与存储 · 提供运行条件</text>
+<text x="870" y="770" fill="#475e72" font-size="16" font-weight="500" text-anchor="end">两者分开规划，集群结束后产物仍可读取</text>
+<rect x="30" y="790" width="410" height="120" rx="10" fill="#fff" stroke="#d4dee6"/>
+<rect x="460" y="790" width="410" height="120" rx="10" fill="#fff" stroke="#d4dee6"/>
+<text x="50" y="823" fill="#132f43" font-size="19" font-weight="700" text-anchor="start">计算资源</text>
+<text x="50" y="856" fill="#475e72" font-size="18" font-weight="500" text-anchor="start">本地、服务器，或 Kubernetes</text>
+<text x="50" y="887" fill="#475e72" font-size="16" font-weight="500" text-anchor="start">使用 Kubernetes 时可由 KubeRay 管理</text>
+<text x="480" y="823" fill="#132f43" font-size="19" font-weight="700" text-anchor="start">共享持久存储</text>
+<text x="480" y="856" fill="#475e72" font-size="18" font-weight="500" text-anchor="start">原始 MCAP、MP4、时间映射、标注</text>
+<text x="480" y="887" fill="#475e72" font-size="16" font-weight="500" text-anchor="start">示例中，各进程按地址直接读写文件</text>
+<path d="M30 938 L870 938" stroke="#d4dee6" stroke-width="1.6" />
+<text x="30" y="972" fill="#07766c" font-size="17" font-weight="700" text-anchor="start">读图提示</text>
+<text x="123" y="972" fill="#475e72" font-size="16" font-weight="500" text-anchor="start">第一层沿箭头看业务。往下看同一份工作用什么接口、由谁执行、依赖什么资源。</text>
+</g>
+</svg>
