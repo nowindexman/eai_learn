@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="413" viewBox="0 0 900 413" role="img" aria-labelledby="title desc">
+<title id="title">两段 MP4 里的红杯，究竟被提起了几次？</title>
+<desc id="desc">前视视频从采集时间零点开始，腕部晚 0.6 秒。前视 4.2 至 6.8 秒与腕部 3.6 至 6.2 秒对应同一个采集时间段。</desc>
+<!-- 箭头表示图中标注的调用、依赖或资源关系。 -->
+<defs><marker id="a07766c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#07766c"/></marker>
+<marker id="a245891" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#245891"/></marker>
+<marker id="a455e72" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#455e72"/></marker>
+<marker id="a9d511d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9d511d"/></marker></defs>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="900" height="413" rx="16" fill="#f6f9fb" stroke="none"/>
+<text x="28" y="36" fill="#07766c" text-anchor="start" font-size="16" font-weight="700">09   /   多视角对齐</text>
+<text x="28" y="78" fill="#142f45" text-anchor="start" font-size="26" font-weight="700">两段 MP4 里的红杯，究竟被提起了几次？</text>
+<text x="29" y="113" fill="#455e72" text-anchor="start" font-size="18" font-weight="500">横轴使用同一采集时钟。示例假定帧率稳定，两个视频相差 0.6 秒开始。</text>
+<text x="200" y="157" fill="#455e72" text-anchor="middle" font-size="16" font-weight="500">0 s</text>
+<path d="M200 169 V332" fill="none" stroke="#cfdce5" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="275" y="157" fill="#455e72" text-anchor="middle" font-size="16" font-weight="500">1 s</text>
+<path d="M275 169 V332" fill="none" stroke="#cfdce5" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="350" y="157" fill="#455e72" text-anchor="middle" font-size="16" font-weight="500">2 s</text>
+<path d="M350 169 V332" fill="none" stroke="#cfdce5" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="425" y="157" fill="#455e72" text-anchor="middle" font-size="16" font-weight="500">3 s</text>
+<path d="M425 169 V332" fill="none" stroke="#cfdce5" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="500" y="157" fill="#455e72" text-anchor="middle" font-size="16" font-weight="500">4 s</text>
+<path d="M500 169 V332" fill="none" stroke="#cfdce5" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="575" y="157" fill="#455e72" text-anchor="middle" font-size="16" font-weight="500">5 s</text>
+<path d="M575 169 V332" fill="none" stroke="#cfdce5" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="650" y="157" fill="#455e72" text-anchor="middle" font-size="16" font-weight="500">6 s</text>
+<path d="M650 169 V332" fill="none" stroke="#cfdce5" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="725" y="157" fill="#455e72" text-anchor="middle" font-size="16" font-weight="500">7 s</text>
+<path d="M725 169 V332" fill="none" stroke="#cfdce5" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="800" y="157" fill="#455e72" text-anchor="middle" font-size="16" font-weight="500">8 s</text>
+<path d="M800 169 V332" fill="none" stroke="#cfdce5" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="30" y="204" fill="#142f45" text-anchor="start" font-size="19" font-weight="700">front.mp4</text>
+<text x="30" y="230" fill="#455e72" text-anchor="start" font-size="16" font-weight="500">0.0 秒开始</text>
+<rect x="200" y="181" width="631" height="60" rx="5" fill="#d9f1eb" stroke="none"/>
+<text x="214" y="218" fill="#07766c" text-anchor="start" font-size="16" font-weight="600">视频从 0 开始</text>
+<rect x="515" y="181" width="195" height="60" rx="5" fill="#07766c" stroke="none"/>
+<text x="612.5" y="206" fill="#fff" text-anchor="middle" font-size="15" font-weight="500">视频内时间</text>
+<text x="612.5" y="229" fill="#fff" text-anchor="middle" font-size="18" font-weight="700">4.2 ~ 6.8 秒</text>
+<text x="30" y="282" fill="#142f45" text-anchor="start" font-size="19" font-weight="700">wrist.mp4</text>
+<text x="30" y="308" fill="#455e72" text-anchor="start" font-size="16" font-weight="500">0.6 秒开始</text>
+<rect x="245" y="259" width="586" height="60" rx="5" fill="#e2edfb" stroke="none"/>
+<text x="259" y="296" fill="#245891" text-anchor="start" font-size="16" font-weight="600">视频从 0 开始</text>
+<rect x="515" y="259" width="195" height="60" rx="5" fill="#245891" stroke="none"/>
+<text x="612.5" y="284" fill="#fff" text-anchor="middle" font-size="15" font-weight="500">视频内时间</text>
+<text x="612.5" y="307" fill="#fff" text-anchor="middle" font-size="18" font-weight="700">3.6 ~ 6.2 秒</text>
+<path d="M515 169 V353" fill="none" stroke="#455e72" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M710 169 V353" fill="none" stroke="#455e72" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M515 345 H710" fill="none" stroke="#455e72" stroke-width="2" />
+<text x="612.5" y="378" fill="#142f45" text-anchor="middle" font-size="19" font-weight="700">统一时间 4.2 ~ 6.8 秒</text>
+<text x="30" y="378" fill="#142f45" text-anchor="start" font-size="18" font-weight="650">同一段动作，两条视角记录</text>
+</g>
+</svg>

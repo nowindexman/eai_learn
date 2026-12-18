@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="506" viewBox="0 0 900 506" role="img" aria-labelledby="title desc">
+<title id="title">同一份作业，三个层级各决定一件事</title>
+<desc id="desc">KubeRay 负责 Ray 集群生命周期，Kubernetes 放置 Pod，Ray 在集群内调度任务与 Actor。</desc>
+<!-- 箭头表示图中标注的调用、依赖或资源关系。 -->
+<defs><marker id="a07766c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#07766c"/></marker>
+<marker id="a245891" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#245891"/></marker>
+<marker id="a455e72" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#455e72"/></marker>
+<marker id="a9d511d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9d511d"/></marker></defs>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="900" height="506" rx="16" fill="#f6f9fb" stroke="none"/>
+<text x="28" y="36" fill="#07766c" text-anchor="start" font-size="16" font-weight="700">00   /   D    部署关系</text>
+<text x="28" y="78" fill="#142f45" text-anchor="start" font-size="26" font-weight="700">同一份作业，三个层级各决定一件事</text>
+<rect x="28" y="108" width="844" height="98" rx="10" fill="#fff" stroke="#cfdce5"/>
+<rect x="28" y="108" width="270" height="98" rx="10" fill="#07766c" stroke="none"/>
+<text x="163" y="148" fill="#fff" text-anchor="middle" font-size="22" font-weight="700">KubeRay</text>
+<text x="163" y="181" fill="#fff" text-anchor="middle" font-size="17" font-weight="500">需要哪些 Pod？</text>
+<text x="323" y="148" fill="#142f45" text-anchor="start" font-size="20" font-weight="650">根据 RayCluster 声明管理集群</text>
+<text x="323" y="180" fill="#455e72" text-anchor="start" font-size="17" font-weight="500">1 个 Head Pod，CPU 与 GPU 两组 Worker Pod</text>
+<path d="M163 207v24" fill="none" stroke="#455e72" stroke-width="2" marker-end="url(#a455e72)" />
+<rect x="28" y="234" width="844" height="98" rx="10" fill="#fff" stroke="#cfdce5"/>
+<rect x="28" y="234" width="270" height="98" rx="10" fill="#245891" stroke="none"/>
+<text x="163" y="274" fill="#fff" text-anchor="middle" font-size="22" font-weight="700">Kubernetes</text>
+<text x="163" y="307" fill="#fff" text-anchor="middle" font-size="17" font-weight="500">Pod 放在哪台主机？</text>
+<text x="323" y="274" fill="#142f45" text-anchor="start" font-size="20" font-weight="650">根据容器资源要求和节点条件安排位置</text>
+<text x="323" y="306" fill="#455e72" text-anchor="start" font-size="17" font-weight="500">GPU Worker Pod → 有空闲设备的主机</text>
+<path d="M163 333v24" fill="none" stroke="#455e72" stroke-width="2" marker-end="url(#a455e72)" />
+<rect x="28" y="360" width="844" height="98" rx="10" fill="#fff" stroke="#cfdce5"/>
+<rect x="28" y="360" width="270" height="98" rx="10" fill="#142f45" stroke="none"/>
+<text x="163" y="400" fill="#fff" text-anchor="middle" font-size="22" font-weight="700">Ray</text>
+<text x="163" y="433" fill="#fff" text-anchor="middle" font-size="17" font-weight="500">计算交给谁执行？</text>
+<text x="323" y="400" fill="#142f45" text-anchor="start" font-size="20" font-weight="650">节点注册后，按应用资源需求安排计算</text>
+<text x="323" y="432" fill="#455e72" text-anchor="start" font-size="17" font-weight="500">转码 Task → CPU 进程，标注 Actor → GPU 进程</text>
+<text x="30" y="489" fill="#455e72" text-anchor="start" font-size="16" font-weight="500">沿图向下读一次启动过程。集群运行后，各层还会根据自己的状态继续调整。</text>
+</g>
+</svg>

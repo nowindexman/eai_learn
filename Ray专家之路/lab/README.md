@@ -1,12 +1,15 @@
 # 可选实验
 
-在 `Ray专家之路` 目录执行。使用 uv 管理独立 Python 3.12 环境。前五个实验只依赖 Ray Core，后三个需要额外安装 Data、PyTorch、Train、Serve 等依赖。全部可以用 CPU 完成。
+在 `Ray专家之路` 目录执行。使用 uv 管理独立 Python 3.12 环境。01–05 和 09 只依赖 Ray Core，06–08 需要额外安装 Data、PyTorch、Train、Serve 等依赖。全部可以用 CPU 完成。
 
 ```bash
 # 先选一个文件，首次运行会同步锁定的依赖。
 uv run --locked python lab/01_trace.py
 
-# 后三项加上 workshop。08 读取 07 导出的权重。
+# 主线实验只回放示例清单和标注，无需录制文件或模型。
+uv run --locked python lab/09_video_refs.py
+
+# 06–08 加上 workshop。08 读取 07 导出的权重。
 uv run --locked --extra workshop python lab/06_data.py
 uv run --locked --extra workshop python lab/07_train.py
 uv run --locked --extra workshop python lab/08_serve.py
@@ -22,6 +25,7 @@ uv run --locked --extra workshop python lab/08_serve.py
 | [06_data](06_data.py) | 临时 Parquet 快照重新读回，3200 行中验证集 640 行 |
 | [07_train](07_train.py) | 本地两个训练进程，权重 −0.4998779296875，导出至 `runs/export/policy.pt` |
 | [08_serve](08_serve.py) | 八个请求输出约等于输入乘 −0.5，测试后自动关闭服务 |
+| [09_video_refs](09_video_refs.py) | 两份采集依次复用同一个标注实例，两路候选时间均映射至 4200～6800 毫秒 |
 
 脚本各自启动本地实例，退出后释放。实验 07 在回环地址启用 Dashboard 供 Train 状态查询，需空闲端口。训练与导出产物保留在 `runs/`。实验 06 和 07 分别隔离数据与梯度问题，07 使用固定的两条样本，不读取 06 的临时文件。
 

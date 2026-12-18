@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="488" viewBox="0 0 900 488" role="img" aria-labelledby="title desc">
+<title id="title">第 42 份采集，两次调用各返回什么？</title>
+<desc id="desc">作业中 Driver 提交转码任务并通过句柄调用模型 Actor。标注调用依赖转码清单，两次调用各有一个独立的结果引用。</desc>
+<!-- 箭头表示图中标注的调用、依赖或资源关系。 -->
+<defs><marker id="a07766c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#07766c"/></marker>
+<marker id="a245891" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#245891"/></marker>
+<marker id="a455e72" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#455e72"/></marker>
+<marker id="a9d511d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9d511d"/></marker></defs>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="900" height="488" rx="16" fill="#f6f9fb" stroke="none"/>
+<text x="28" y="36" fill="#07766c" text-anchor="start" font-size="16" font-weight="700">00   /   A    核心概念</text>
+<text x="28" y="78" fill="#142f45" text-anchor="start" font-size="26" font-weight="700">第 42 份采集，两次调用各返回什么？</text>
+<rect x="27" y="101" width="846" height="354" rx="14" fill="#fff" stroke="#cfdce5"/>
+<text x="48" y="134" fill="#142f45" text-anchor="start" font-size="19" font-weight="700">Job    /    处理 1 万份 MCAP</text>
+<rect x="259" y="152" width="382" height="76" rx="10" fill="#142f45" stroke="none"/>
+<text x="450" y="182" fill="#fff" text-anchor="middle" font-size="20" font-weight="700">Driver  主程序</text>
+<text x="450" y="209" fill="#fff" text-anchor="middle" font-size="16" font-weight="500">提交转码，安排标注，收集结果</text>
+<path d="M305 228 V252 H155 V290" fill="none" stroke="#07766c" stroke-width="2" marker-end="url(#a07766c)" />
+<path d="M595 228 V252 H745 V290" fill="none" stroke="#245891" stroke-width="2" marker-end="url(#a245891)" />
+<text x="177" y="243" fill="#07766c" text-anchor="middle" font-size="17" font-weight="650">① 提交转码</text>
+<text x="725" y="243" fill="#245891" text-anchor="middle" font-size="17" font-weight="650">② 通过句柄提交标注</text>
+<rect x="48" y="294" width="227" height="76" rx="10" fill="#07766c" stroke="none"/>
+<text x="161.5" y="324" fill="#fff" text-anchor="middle" font-size="20" font-weight="700">Task  一次转码</text>
+<text x="161.5" y="351" fill="#fff" text-anchor="middle" font-size="16" font-weight="500">第 42 份 MCAP → MP4</text>
+<rect x="625" y="294" width="227" height="76" rx="10" fill="#245891" stroke="none"/>
+<text x="738.5" y="324" fill="#fff" text-anchor="middle" font-size="20" font-weight="700">Actor  常驻模型</text>
+<text x="738.5" y="351" fill="#fff" text-anchor="middle" font-size="16" font-weight="500">同一实例继续标注第 43 份</text>
+<path d="M275 332 H620" fill="none" stroke="#455e72" stroke-width="2" marker-end="url(#a455e72)" stroke-dasharray="6 5"/>
+<text x="450" y="316" fill="#455e72" text-anchor="middle" font-size="18" font-weight="650">ObjectRef ①  ·  视频清单</text>
+<text x="450" y="356" fill="#455e72" text-anchor="middle" font-size="16" font-weight="500">依赖就绪后，方法收到清单</text>
+<path d="M739 370 V414 H600" fill="none" stroke="#245891" stroke-width="2" marker-end="url(#a245891)" />
+<rect x="301" y="392" width="296" height="44" rx="10" fill="#e2edfb" stroke="none"/>
+<text x="449" y="420" fill="#245891" text-anchor="middle" font-size="17" font-weight="650">ObjectRef ②  ·  标注地址与状态</text>
+</g>
+</svg>

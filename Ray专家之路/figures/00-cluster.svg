@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="594" viewBox="0 0 900 594" role="img" aria-labelledby="title desc">
+<title id="title">同一份视频，调度消息和文件走哪条路？</title>
+<desc id="desc">Head 和两个 Worker 节点都有 raylet 与对象存储。虚线概括控制信息，彩色箭头突出 MP4 由 CPU 进程写入共享存储并由模型进程读取。</desc>
+<!-- 箭头表示图中标注的调用、依赖或资源关系。 -->
+<defs><marker id="a07766c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#07766c"/></marker>
+<marker id="a245891" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#245891"/></marker>
+<marker id="a455e72" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#455e72"/></marker>
+<marker id="a9d511d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9d511d"/></marker></defs>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="900" height="594" rx="16" fill="#f6f9fb" stroke="none"/>
+<text x="28" y="36" fill="#07766c" text-anchor="start" font-size="16" font-weight="700">00   /   B    集群内部</text>
+<text x="28" y="78" fill="#142f45" text-anchor="start" font-size="26" font-weight="700">同一份视频，调度消息和文件走哪条路？</text>
+<rect x="28" y="104" width="844" height="138" rx="10" fill="#fff" stroke="#cfdce5"/>
+<text x="46" y="134" fill="#142f45" text-anchor="start" font-size="19" font-weight="700">Head 节点</text>
+<rect x="44" y="150" width="243" height="76" rx="10" fill="#e7eff5" stroke="none"/>
+<text x="165.5" y="180" fill="#142f45" text-anchor="middle" font-size="20" font-weight="700">GCS</text>
+<text x="165.5" y="207" fill="#142f45" text-anchor="middle" font-size="16" font-weight="500">维护集群元数据</text>
+<rect x="306" y="150" width="280" height="76" rx="10" fill="#e7eff5" stroke="none"/>
+<text x="446" y="180" fill="#142f45" text-anchor="middle" font-size="20" font-weight="700">raylet  ·  对象存储</text>
+<text x="446" y="207" fill="#142f45" text-anchor="middle" font-size="16" font-weight="500">本节点调度与对象共享</text>
+<rect x="605" y="150" width="250" height="76" rx="10" fill="#e7eff5" stroke="none"/>
+<text x="730" y="180" fill="#142f45" text-anchor="middle" font-size="20" font-weight="700">Dashboard</text>
+<text x="730" y="207" fill="#142f45" text-anchor="middle" font-size="16" font-weight="500">查看作业与资源状态</text>
+<path d="M166 226 V265 H230 V303" fill="none" stroke="#455e72" stroke-width="2" marker-end="url(#a455e72)" stroke-dasharray="6 5"/>
+<path d="M166 265 H668 V303" fill="none" stroke="#455e72" stroke-width="2" marker-end="url(#a455e72)" stroke-dasharray="6 5"/>
+<rect x="327" y="247" width="246" height="34" rx="10" fill="#f6f9fb" stroke="none"/>
+<text x="450" y="271" fill="#455e72" text-anchor="middle" font-size="17" font-weight="600">节点信息与集群状态</text>
+<rect x="28" y="306" width="407" height="170" rx="10" fill="#fff" stroke="#cfdce5"/>
+<text x="46" y="336" fill="#07766c" text-anchor="start" font-size="19" font-weight="700">CPU Worker 节点</text>
+<rect x="44" y="350" width="177" height="44" rx="10" fill="#e7eff5" stroke="none"/>
+<text x="132" y="378" fill="#142f45" text-anchor="middle" font-size="18" font-weight="650">raylet</text>
+<rect x="241" y="350" width="177" height="44" rx="10" fill="#e7eff5" stroke="none"/>
+<text x="330" y="378" fill="#142f45" text-anchor="middle" font-size="17" font-weight="650">本地对象存储</text>
+<path d="M132 394v18" fill="none" stroke="#07766c" stroke-width="2" marker-end="url(#a07766c)" />
+<rect x="44" y="414" width="374" height="45" rx="10" fill="#07766c" stroke="none"/>
+<text x="231" y="443" fill="#fff" text-anchor="middle" font-size="18" font-weight="650">普通 Worker 进程   ·   生成 MP4</text>
+<rect x="465" y="306" width="407" height="170" rx="10" fill="#fff" stroke="#cfdce5"/>
+<text x="483" y="336" fill="#245891" text-anchor="start" font-size="19" font-weight="700">GPU Worker 节点</text>
+<rect x="481" y="350" width="177" height="44" rx="10" fill="#e7eff5" stroke="none"/>
+<text x="569" y="378" fill="#142f45" text-anchor="middle" font-size="18" font-weight="650">raylet</text>
+<rect x="678" y="350" width="177" height="44" rx="10" fill="#e7eff5" stroke="none"/>
+<text x="767" y="378" fill="#142f45" text-anchor="middle" font-size="17" font-weight="650">本地对象存储</text>
+<path d="M569 394v18" fill="none" stroke="#245891" stroke-width="2" marker-end="url(#a245891)" />
+<rect x="481" y="414" width="374" height="45" rx="10" fill="#245891" stroke="none"/>
+<text x="668" y="443" fill="#fff" text-anchor="middle" font-size="18" font-weight="650">Actor 专属进程   ·   视频标注</text>
+<path d="M230 460v69" fill="none" stroke="#07766c" stroke-width="2" marker-end="url(#a07766c)" />
+<path d="M668 531 V463" fill="none" stroke="#245891" stroke-width="2" marker-end="url(#a245891)" />
+<text x="245" y="509" fill="#07766c" text-anchor="start" font-size="16" font-weight="600">写入 MP4 和时间映射</text>
+<text x="683" y="509" fill="#245891" text-anchor="start" font-size="16" font-weight="600">读取 MP4</text>
+<rect x="28" y="532" width="844" height="44" rx="10" fill="#142f45" stroke="none"/>
+<text x="450" y="560" fill="#fff" text-anchor="middle" font-size="18" font-weight="650">共享持久存储    /    MCAP、MP4、时间映射与标注</text>
+</g>
+</svg>
