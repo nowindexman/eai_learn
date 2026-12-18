@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="469" viewBox="0 0 900 469" role="img" aria-labelledby="title desc">
+<title id="title">128 卡集群容量分配</title>
+<desc id="desc">五台在线，一台周转，两台离线，八台用于同步训练。</desc>
+<!-- 图中所有文字与几何标记均使用本地矢量元素。 -->
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="900" height="469" rx="16" fill="#f6f9fb" stroke="none"/>
+<text x="30" y="38" fill="#07766c" font-size="16" font-weight="700" text-anchor="start">13   /   容量规划</text>
+<text x="30" y="78" fill="#132f43" font-size="27" font-weight="700" text-anchor="start">16 台主机，128 张 GPU 如何分配</text>
+<text x="33" y="115" fill="#475e72" font-size="18" font-weight="500" text-anchor="start">每格代表一台八卡主机。在线池的每台主机承载两个四卡副本。</text>
+<rect x="32" y="142" width="96" height="93" rx="9" fill="#07766c" stroke="none"/>
+<text x="80" y="171" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">H01</text>
+<text x="80" y="198" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">在线</text>
+<rect x="40" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="50" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="60" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="70" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="83" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="93" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="103" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="113" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="137" y="142" width="96" height="93" rx="9" fill="#07766c" stroke="none"/>
+<text x="185" y="171" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">H02</text>
+<text x="185" y="198" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">在线</text>
+<rect x="145" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="155" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="165" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="175" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="188" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="198" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="208" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="218" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="242" y="142" width="96" height="93" rx="9" fill="#07766c" stroke="none"/>
+<text x="290" y="171" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">H03</text>
+<text x="290" y="198" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">在线</text>
+<rect x="250" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="260" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="270" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="280" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="293" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="303" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="313" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="323" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="347" y="142" width="96" height="93" rx="9" fill="#07766c" stroke="none"/>
+<text x="395" y="171" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">H04</text>
+<text x="395" y="198" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">在线</text>
+<rect x="355" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="365" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="375" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="385" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="398" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="408" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="418" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="428" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="452" y="142" width="96" height="93" rx="9" fill="#07766c" stroke="none"/>
+<text x="500" y="171" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">H05</text>
+<text x="500" y="198" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">在线</text>
+<rect x="460" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="470" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="480" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="490" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="503" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="513" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="523" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="533" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="557" y="142" width="96" height="93" rx="9" fill="#9f4c14" stroke="none"/>
+<text x="605" y="171" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">H06</text>
+<text x="605" y="198" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">周转</text>
+<rect x="565" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="575" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="585" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="595" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="605" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="615" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="625" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="635" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="662" y="142" width="96" height="93" rx="9" fill="#475e72" stroke="none"/>
+<text x="710" y="171" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">H07</text>
+<text x="710" y="198" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">离线</text>
+<rect x="670" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="680" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="690" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="700" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="710" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="720" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="730" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="740" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="767" y="142" width="96" height="93" rx="9" fill="#475e72" stroke="none"/>
+<text x="815" y="171" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">H08</text>
+<text x="815" y="198" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">离线</text>
+<rect x="775" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="785" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="795" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="805" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="815" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="825" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="835" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="845" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="32" y="250" width="96" height="93" rx="9" fill="#245891" stroke="none"/>
+<text x="80" y="279" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">H09</text>
+<text x="80" y="306" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">训练</text>
+<rect x="40" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="50" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="60" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="70" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="80" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="90" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="100" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="110" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="137" y="250" width="96" height="93" rx="9" fill="#245891" stroke="none"/>
+<text x="185" y="279" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">H10</text>
+<text x="185" y="306" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">训练</text>
+<rect x="145" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="155" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="165" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="175" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="185" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="195" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="205" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="215" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="242" y="250" width="96" height="93" rx="9" fill="#245891" stroke="none"/>
+<text x="290" y="279" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">H11</text>
+<text x="290" y="306" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">训练</text>
+<rect x="250" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="260" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="270" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="280" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="290" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="300" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="310" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="320" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="347" y="250" width="96" height="93" rx="9" fill="#245891" stroke="none"/>
+<text x="395" y="279" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">H12</text>
+<text x="395" y="306" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">训练</text>
+<rect x="355" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="365" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="375" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="385" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="395" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="405" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="415" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="425" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="452" y="250" width="96" height="93" rx="9" fill="#245891" stroke="none"/>
+<text x="500" y="279" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">H13</text>
+<text x="500" y="306" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">训练</text>
+<rect x="460" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="470" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="480" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="490" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="500" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="510" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="520" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="530" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="557" y="250" width="96" height="93" rx="9" fill="#245891" stroke="none"/>
+<text x="605" y="279" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">H14</text>
+<text x="605" y="306" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">训练</text>
+<rect x="565" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="575" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="585" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="595" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="605" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="615" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="625" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="635" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="662" y="250" width="96" height="93" rx="9" fill="#245891" stroke="none"/>
+<text x="710" y="279" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">H15</text>
+<text x="710" y="306" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">训练</text>
+<rect x="670" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="680" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="690" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="700" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="710" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="720" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="730" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="740" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="767" y="250" width="96" height="93" rx="9" fill="#245891" stroke="none"/>
+<text x="815" y="279" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">H16</text>
+<text x="815" y="306" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">训练</text>
+<rect x="775" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="785" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="795" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="805" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="815" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="825" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="835" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="845" y="320" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<rect x="34" y="368" width="11" height="19" rx="3" fill="#07766c" stroke="none"/>
+<text x="53" y="384" fill="#132f43" font-size="18" font-weight="600" text-anchor="start">在线 40 卡</text>
+<rect x="246" y="368" width="11" height="19" rx="3" fill="#9f4c14" stroke="none"/>
+<text x="265" y="384" fill="#132f43" font-size="18" font-weight="600" text-anchor="start">周转 8 卡</text>
+<rect x="458" y="368" width="11" height="19" rx="3" fill="#475e72" stroke="none"/>
+<text x="477" y="384" fill="#132f43" font-size="18" font-weight="600" text-anchor="start">离线 16 卡</text>
+<rect x="670" y="368" width="11" height="19" rx="3" fill="#245891" stroke="none"/>
+<text x="689" y="384" fill="#132f43" font-size="18" font-weight="600" text-anchor="start">训练 64 卡</text>
+<path d="M33 406 L867 406" stroke="#d4dee6" stroke-width="1.6" />
+<text x="33" y="443" fill="#132f43" font-size="18" font-weight="500" text-anchor="start">在线池失去任意一台主机后，还剩 4 台、32 张卡、8 个已加载模型的副本。</text>
+</g>
+</svg>

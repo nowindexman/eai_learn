@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="435" viewBox="0 0 900 435" role="img" aria-labelledby="title desc">
+<title id="title">同一组任务的两种提交时间线</title>
+<desc id="desc">逐个等待耗时 1.231 秒，先提交再等待耗时 0.616 秒。横轴单位为秒。</desc>
+<!-- 图中所有文字与几何标记均使用本地矢量元素。 -->
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="900" height="435" rx="16" fill="#f6f9fb" stroke="none"/>
+<text x="30" y="38" fill="#07766c" font-size="16" font-weight="700" text-anchor="start">01   /   执行时间线</text>
+<text x="30" y="78" fill="#132f43" font-size="27" font-weight="700" text-anchor="start">同样四个任务，等待的位置改变了并发度</text>
+<path d="M154 135 L154 376" stroke="#d4dee6" stroke-width="1.6" stroke-dasharray="4 5"/>
+<text x="154" y="118" fill="#475e72" font-size="16" font-weight="500" text-anchor="middle">0.0</text>
+<path d="M264 135 L264 376" stroke="#d4dee6" stroke-width="1.6" stroke-dasharray="4 5"/>
+<text x="264" y="118" fill="#475e72" font-size="16" font-weight="500" text-anchor="middle">0.2</text>
+<path d="M374 135 L374 376" stroke="#d4dee6" stroke-width="1.6" stroke-dasharray="4 5"/>
+<text x="374" y="118" fill="#475e72" font-size="16" font-weight="500" text-anchor="middle">0.4</text>
+<path d="M484.00000000000006 135 L484.00000000000006 376" stroke="#d4dee6" stroke-width="1.6" stroke-dasharray="4 5"/>
+<text x="484.00000000000006" y="118" fill="#475e72" font-size="16" font-weight="500" text-anchor="middle">0.6</text>
+<path d="M594 135 L594 376" stroke="#d4dee6" stroke-width="1.6" stroke-dasharray="4 5"/>
+<text x="594" y="118" fill="#475e72" font-size="16" font-weight="500" text-anchor="middle">0.8</text>
+<path d="M704 135 L704 376" stroke="#d4dee6" stroke-width="1.6" stroke-dasharray="4 5"/>
+<text x="704" y="118" fill="#475e72" font-size="16" font-weight="500" text-anchor="middle">1.0</text>
+<path d="M814.0000000000001 135 L814.0000000000001 376" stroke="#d4dee6" stroke-width="1.6" stroke-dasharray="4 5"/>
+<text x="814.0000000000001" y="118" fill="#475e72" font-size="16" font-weight="500" text-anchor="middle">1.2</text>
+<text x="868" y="118" fill="#475e72" font-size="16" font-weight="500" text-anchor="end">秒</text>
+<text x="32" y="192" fill="#475e72" font-size="18" font-weight="500" text-anchor="start">进程 A</text>
+<rect x="154" y="166" width="687" height="36" rx="6" fill="#e8eff4" stroke="none"/>
+<rect x="155.1" y="166" width="331.20000000000005" height="36" rx="5" fill="#245891" stroke="none"/>
+<text x="321.2" y="191" fill="#fff" font-size="17" font-weight="650" text-anchor="middle">任务 0</text>
+<rect x="488.95" y="166" width="111.75000000000006" height="36" rx="5" fill="#07766c" stroke="none"/>
+<text x="545.325" y="191" fill="#fff" font-size="17" font-weight="650" text-anchor="middle">任务 1</text>
+<rect x="602.8" y="166" width="111.75" height="36" rx="5" fill="#07766c" stroke="none"/>
+<text x="659.175" y="191" fill="#fff" font-size="17" font-weight="650" text-anchor="middle">任务 2</text>
+<rect x="718.3000000000001" y="166" width="111.19999999999993" height="36" rx="5" fill="#07766c" stroke="none"/>
+<text x="774.4000000000001" y="191" fill="#fff" font-size="17" font-weight="650" text-anchor="middle">任务 3</text>
+<text x="32" y="239" fill="#475e72" font-size="18" font-weight="500" text-anchor="start">进程 B</text>
+<rect x="154" y="213" width="687" height="36" rx="6" fill="#e8eff4" stroke="none"/>
+<text x="174" y="238" fill="#475e72" font-size="17" font-weight="500" text-anchor="start">空闲</text>
+<text x="32" y="311" fill="#475e72" font-size="18" font-weight="500" text-anchor="start">进程 A</text>
+<rect x="154" y="285" width="687" height="36" rx="6" fill="#e8eff4" stroke="none"/>
+<rect x="155.65" y="285" width="331.75" height="36" rx="5" fill="#245891" stroke="none"/>
+<text x="322.025" y="310" fill="#fff" font-size="17" font-weight="650" text-anchor="middle">任务 0</text>
+<text x="32" y="358" fill="#475e72" font-size="18" font-weight="500" text-anchor="start">进程 B</text>
+<rect x="154" y="332" width="687" height="36" rx="6" fill="#e8eff4" stroke="none"/>
+<rect x="155.65" y="332" width="108.99999999999997" height="36" rx="5" fill="#07766c" stroke="none"/>
+<text x="210.65" y="357" fill="#fff" font-size="17" font-weight="650" text-anchor="middle">任务 1</text>
+<rect x="266.2" y="332" width="111.75" height="36" rx="5" fill="#07766c" stroke="none"/>
+<text x="322.575" y="357" fill="#fff" font-size="17" font-weight="650" text-anchor="middle">任务 2</text>
+<rect x="380.04999999999995" y="332" width="110.65000000000003" height="36" rx="5" fill="#07766c" stroke="none"/>
+<text x="435.875" y="357" fill="#fff" font-size="17" font-weight="650" text-anchor="middle">任务 3</text>
+<text x="30" y="152" fill="#132f43" font-size="18" font-weight="700" text-anchor="start">逐个等待</text>
+<text x="855" y="152" fill="#132f43" font-size="19" font-weight="700" text-anchor="end">1.231 秒</text>
+<text x="30" y="272" fill="#132f43" font-size="18" font-weight="700" text-anchor="start">先提交再等待</text>
+<text x="855" y="272" fill="#132f43" font-size="19" font-weight="700" text-anchor="end">0.616 秒</text>
+<text x="30" y="411" fill="#475e72" font-size="18" font-weight="500" text-anchor="start">下半图中，进程 B 趁任务 0 运行时完成了其余三个任务。</text>
+</g>
+</svg>

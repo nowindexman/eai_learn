@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="467" viewBox="0 0 900 467" role="img" aria-labelledby="title desc">
+<title id="title">模型副本与流水线并行</title>
+<desc id="desc">方案 A 两个独立副本各使用四卡。方案 B 前后两段各用四卡，段间传送激活。</desc>
+<!-- 图中所有文字与几何标记均使用本地矢量元素。 -->
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="900" height="467" rx="16" fill="#f6f9fb" stroke="none"/>
+<text x="30" y="38" fill="#07766c" font-size="16" font-weight="700" text-anchor="start">08   /   模型并行</text>
+<text x="30" y="78" fill="#132f43" font-size="27" font-weight="700" text-anchor="start">八张卡，运行两份模型还是一份模型？</text>
+<text x="35" y="128" fill="#132f43" font-size="20" font-weight="700" text-anchor="start">方案 A    两份模型，各接一批请求</text>
+<text x="855" y="128" fill="#475e72" font-size="18" font-weight="600" text-anchor="end">TP = 4     PP = 1</text>
+<rect x="36" y="147" width="374" height="103" rx="10" fill="#fff" stroke="#d4dee6"/>
+<text x="53" y="177" fill="#132f43" font-size="18" font-weight="650" text-anchor="start">节点 A    /    完整模型 1</text>
+<rect x="52" y="190" width="80" height="43" rx="6" fill="#07766c" stroke="none"/>
+<text x="92" y="218" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">卡 1</text>
+<rect x="139" y="190" width="80" height="43" rx="6" fill="#07766c" stroke="none"/>
+<text x="179" y="218" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">卡 2</text>
+<rect x="226" y="190" width="80" height="43" rx="6" fill="#07766c" stroke="none"/>
+<text x="266" y="218" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">卡 3</text>
+<rect x="313" y="190" width="80" height="43" rx="6" fill="#07766c" stroke="none"/>
+<text x="353" y="218" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">卡 4</text>
+<rect x="490" y="147" width="374" height="103" rx="10" fill="#fff" stroke="#d4dee6"/>
+<text x="507" y="177" fill="#132f43" font-size="18" font-weight="650" text-anchor="start">节点 B    /    完整模型 2</text>
+<rect x="506" y="190" width="80" height="43" rx="6" fill="#245891" stroke="none"/>
+<text x="546" y="218" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">卡 1</text>
+<rect x="593" y="190" width="80" height="43" rx="6" fill="#245891" stroke="none"/>
+<text x="633" y="218" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">卡 2</text>
+<rect x="680" y="190" width="80" height="43" rx="6" fill="#245891" stroke="none"/>
+<text x="720" y="218" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">卡 3</text>
+<rect x="767" y="190" width="80" height="43" rx="6" fill="#245891" stroke="none"/>
+<text x="807" y="218" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">卡 4</text>
+<text x="450" y="206" fill="#475e72" font-size="16" font-weight="500" text-anchor="middle">独立</text>
+<text x="35" y="305" fill="#132f43" font-size="20" font-weight="700" text-anchor="start">方案 B    一份模型，分成前后两段</text>
+<text x="855" y="305" fill="#475e72" font-size="18" font-weight="600" text-anchor="end">TP = 4     PP = 2</text>
+<rect x="36" y="324" width="374" height="103" rx="10" fill="#fff" stroke="#d4dee6"/>
+<text x="53" y="354" fill="#132f43" font-size="18" font-weight="650" text-anchor="start">节点 A    /    前半层</text>
+<rect x="52" y="367" width="80" height="43" rx="6" fill="#07766c" stroke="none"/>
+<text x="92" y="395" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">卡 1</text>
+<rect x="139" y="367" width="80" height="43" rx="6" fill="#07766c" stroke="none"/>
+<text x="179" y="395" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">卡 2</text>
+<rect x="226" y="367" width="80" height="43" rx="6" fill="#07766c" stroke="none"/>
+<text x="266" y="395" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">卡 3</text>
+<rect x="313" y="367" width="80" height="43" rx="6" fill="#07766c" stroke="none"/>
+<text x="353" y="395" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">卡 4</text>
+<rect x="490" y="324" width="374" height="103" rx="10" fill="#fff" stroke="#d4dee6"/>
+<text x="507" y="354" fill="#132f43" font-size="18" font-weight="650" text-anchor="start">节点 B    /    后半层</text>
+<rect x="506" y="367" width="80" height="43" rx="6" fill="#245891" stroke="none"/>
+<text x="546" y="395" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">卡 1</text>
+<rect x="593" y="367" width="80" height="43" rx="6" fill="#245891" stroke="none"/>
+<text x="633" y="395" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">卡 2</text>
+<rect x="680" y="367" width="80" height="43" rx="6" fill="#245891" stroke="none"/>
+<text x="720" y="395" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">卡 3</text>
+<rect x="767" y="367" width="80" height="43" rx="6" fill="#245891" stroke="none"/>
+<text x="807" y="395" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">卡 4</text>
+<path d="M417 386 L482 386" stroke="#132f43" stroke-width="1.6" />
+<path d="M473 379 l10 7 -10 7" fill="#132f43"/>
+<text x="450" y="372" fill="#132f43" font-size="15" font-weight="500" text-anchor="middle">激活</text>
+<path d="M36 264 L864 264" stroke="#d4dee6" stroke-width="1.6" />
+<text x="36" y="452" fill="#475e72" font-size="17" font-weight="500" text-anchor="start">每个节点内部，四张卡共同完成该节点承载的层计算。</text>
+</g>
+</svg>
