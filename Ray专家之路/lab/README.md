@@ -1,13 +1,13 @@
 # 可选实验
 
-在 `Ray专家之路` 目录执行。使用 uv 管理独立 Python 3.12 环境。01–05 和 09 只依赖 Ray Core，06–08 需要额外安装 Data、PyTorch、Train、Serve 等依赖。全部可以用 CPU 完成。
+在 `Ray专家之路` 目录执行。使用 uv 管理独立 Python 3.12 环境。01–05 只依赖 Ray Core，06–08 需要额外安装 Data、PyTorch、Train、Serve 等依赖。09 使用 video 依赖组，另需系统可调用 ffmpeg 命令。全部可以用 CPU 完成。
 
 ```bash
 # 先选一个文件，首次运行会同步锁定的依赖。
 uv run --locked python lab/01_trace.py
 
-# 主线实验只回放示例清单和标注，无需录制文件或模型。
-uv run --locked python lab/09_video_refs.py
+# 主线实验自动生成临时 MCAP 和 MP4，无需下载模型。
+uv run --locked --extra video python lab/09_video_refs.py
 
 # 06–08 加上 workshop。08 读取 07 导出的权重。
 uv run --locked --extra workshop python lab/06_data.py
@@ -25,9 +25,17 @@ uv run --locked --extra workshop python lab/08_serve.py
 | [06_data](06_data.py) | 临时 Parquet 快照重新读回，3200 行中验证集 640 行 |
 | [07_train](07_train.py) | 本地两个训练进程，权重 −0.4998779296875，导出至 `runs/export/policy.pt` |
 | [08_serve](08_serve.py) | 八个请求输出约等于输入乘 −0.5，测试后自动关闭服务 |
-| [09_video_refs](09_video_refs.py) | 两份采集依次复用同一个标注实例，两路候选时间均映射至 4200～6800 毫秒 |
+| [09_video_refs](09_video_refs.py) | 第 42 份两路精标对齐到 4200～6800 毫秒，第 43 份对齐到 4400～6800 毫秒 |
 
 脚本各自启动本地实例，退出后释放。实验 07 在回环地址启用 Dashboard 供 Train 状态查询，需空闲端口。训练与导出产物保留在 `runs/`。实验 06 和 07 分别隔离数据与梯度问题，07 使用固定的两条样本，不读取 06 的临时文件。
+
+## 09 实验里，模型 2 怎么用到两份输入
+
+`record` 生成两路 16×16 的灰度消息，用亮帧模拟动作。`transcode` 读取真实 MCAP，调用 FFmpeg 生成 MP4 和逐帧源时间 JSON。与正文的 Parquet 示例相比，这里用 JSON 便于直接读取。文件均在本机临时目录，退出后清理。
+
+两个 CPU Actor 分别执行两套教学规则，代替真实大模型。模型 1 读 MP4，把候选范围向外取整到秒并写入粗标 JSON。模型 2 **重新解码相同的 MP4，再按粗标范围逐帧核对**，输出毫秒级半开时间区间。实验固定每路只有一段亮帧，不处理真实采集格式或通用语义识别。
+
+改变原片而保持粗标相同，精标起点会改变。固定前视原片 42，将候选窗改成 5000～7000 毫秒，最后一个断言验证精标起点会被限制到 5000 毫秒。[第 09 章](../课程/09-具身智能.md)解释这一取舍。
 
 ## 以后有集群时
 

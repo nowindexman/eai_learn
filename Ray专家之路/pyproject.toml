@@ -5,6 +5,7 @@ requires-python = ">=3.12,<3.13"
 dependencies = ["ray==2.61.0"]
 
 [project.optional-dependencies]
+video = ["mcap>=1.2,<2"]
 workshop = ["ray[data,train,serve,default]==2.61.0", "torch>=2.8,<3"]
 
 # Linux 的入门实验也只使用 CPU。

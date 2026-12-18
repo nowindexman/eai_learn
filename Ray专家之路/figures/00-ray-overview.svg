@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="1000" viewBox="0 0 900 1000" role="img" aria-labelledby="title desc">
-<title id="title">Ray 全景图，从机器人采集到视频语义标注</title>
-<desc id="desc">离线作业由 Driver 协调，CPU 任务生成 MP4，GPU Actor 读取并标注视频。五个上层库建立在 Ray Core 上。集群有一个 Head 和两个示例 Worker 节点，文件保存在共享持久存储。</desc>
+<title id="title">Ray 全景图，从机器人采集到视频粗标与精标</title>
+<desc id="desc">离线作业由 Driver 协调，CPU 任务生成 MP4，模型 1 粗标，模型 2 读取原片和粗标做精标。五个上层库建立在 Ray Core 上。集群有一个 Head 和两个示例 Worker 节点，文件保存在共享持久存储。</desc>
 <!-- 图中所有文字与几何标记均使用本地矢量元素。 -->
 <g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
 <rect x="0" y="0" width="900" height="1000" rx="16" fill="#f6f9fb" stroke="none"/>
@@ -9,25 +9,30 @@
 <path d="M30 97 L870 97" stroke="#d4dee6" stroke-width="1.6" />
 <text x="30" y="130" fill="#132f43" font-size="20" font-weight="700" text-anchor="start">01    应用 · 一次离线标注作业</text>
 <text x="870" y="130" fill="#475e72" font-size="16" font-weight="500" text-anchor="end">Driver 读取清单，提交工作，汇总进度</text>
-<rect x="30" y="150" width="142" height="76" rx="9" fill="#e8eff4" stroke="none"/>
-<text x="101" y="180" fill="#132f43" font-size="19" font-weight="700" text-anchor="middle">MCAP</text>
-<text x="101" y="207" fill="#132f43" font-size="16" font-weight="500" text-anchor="middle">相机消息</text>
-<rect x="196" y="150" width="194" height="76" rx="9" fill="#07766c" stroke="none"/>
-<text x="293" y="180" fill="#fff" font-size="19" font-weight="700" text-anchor="middle">CPU Task</text>
-<text x="293" y="207" fill="#fff" font-size="16" font-weight="500" text-anchor="middle">按相机生成 MP4</text>
-<rect x="510" y="150" width="204" height="76" rx="9" fill="#245891" stroke="none"/>
-<text x="612" y="180" fill="#fff" font-size="19" font-weight="700" text-anchor="middle">GPU Actor</text>
-<text x="612" y="207" fill="#fff" font-size="16" font-weight="500" text-anchor="middle">复用视频大模型</text>
-<rect x="738" y="150" width="132" height="76" rx="9" fill="#e8eff4" stroke="none"/>
-<text x="804" y="180" fill="#132f43" font-size="19" font-weight="700" text-anchor="middle">标注结果</text>
-<text x="804" y="207" fill="#132f43" font-size="16" font-weight="500" text-anchor="middle">动作与时间段</text>
-<path d="M173 188 L190 188" stroke="#475e72" stroke-width="1.6" />
-<path d="M188 182 l9 6 -9 6 Z" fill="#475e72"/>
-<path d="M393 188 L500 188" stroke="#475e72" stroke-width="1.6" />
-<path d="M498 182 l9 6 -9 6 Z" fill="#475e72"/>
-<text x="450" y="175" fill="#475e72" font-size="16" font-weight="600" text-anchor="middle">视频地址等</text>
-<path d="M716 188 L732 188" stroke="#475e72" stroke-width="1.6" />
-<path d="M730 182 l9 6 -9 6 Z" fill="#475e72"/>
+<defs><marker id="a07766c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#07766c"/></marker>
+<marker id="a245891" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#245891"/></marker>
+<marker id="a455e72" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#455e72"/></marker>
+<marker id="a9d511d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9d511d"/></marker></defs>
+<rect x="30" y="142" width="171" height="76" rx="10" fill="#07766c" stroke="none"/>
+<text x="115.5" y="172" fill="#fff" text-anchor="middle" font-size="20" font-weight="700">转码 Task</text>
+<text x="115.5" y="199" fill="#fff" text-anchor="middle" font-size="16" font-weight="500">MCAP → MP4</text>
+<rect x="293" y="142" width="171" height="76" rx="10" fill="#9d511d" stroke="none"/>
+<text x="378.5" y="172" fill="#fff" text-anchor="middle" font-size="20" font-weight="700">模型 1</text>
+<text x="378.5" y="199" fill="#fff" text-anchor="middle" font-size="16" font-weight="500">粗标候选区间</text>
+<rect x="556" y="142" width="171" height="76" rx="10" fill="#245891" stroke="none"/>
+<text x="641.5" y="172" fill="#fff" text-anchor="middle" font-size="20" font-weight="700">模型 2</text>
+<text x="641.5" y="199" fill="#fff" text-anchor="middle" font-size="16" font-weight="500">精标动作与边界</text>
+<rect x="775" y="142" width="95" height="76" rx="10" fill="#e7eff5" stroke="none"/>
+<text x="822" y="174" fill="#142f45" text-anchor="middle" font-size="18" font-weight="700">精标</text>
+<text x="822" y="198" fill="#142f45" text-anchor="middle" font-size="16" font-weight="500">JSON</text>
+<path d="M201 181 H290" fill="none" stroke="#07766c" stroke-width="2" marker-end="url(#a07766c)" />
+<text x="247" y="172" fill="#07766c" text-anchor="middle" font-size="16" font-weight="650">原片</text>
+<path d="M464 181 H553" fill="none" stroke="#9d511d" stroke-width="2" marker-end="url(#a9d511d)" />
+<text x="510" y="172" fill="#9d511d" text-anchor="middle" font-size="16" font-weight="650">粗标</text>
+<path d="M727 181 H772" fill="none" stroke="#455e72" stroke-width="2" marker-end="url(#a455e72)" />
+<path d="M115 218 V242 H641 V221" fill="none" stroke="#07766c" stroke-width="2" marker-end="url(#a07766c)" />
+<rect x="275" y="224" width="210" height="26" rx="10" fill="#f6f9fb" stroke="none"/>
+<text x="380" y="243" fill="#07766c" text-anchor="middle" font-size="17" font-weight="650">同一份原始 MP4</text>
 <text x="30" y="273" fill="#132f43" font-size="20" font-weight="700" text-anchor="start">02    编程接口 · 两种写法</text>
 <text x="870" y="273" fill="#475e72" font-size="16" font-weight="500" text-anchor="end">可直接调用 Core，也可按需选用上层库</text>
 <rect x="30" y="291" width="160" height="76" rx="9" fill="#d8eee9" stroke="none"/>
@@ -74,8 +79,8 @@
 <rect x="602" y="554" width="268" height="170" rx="9" fill="#fff" stroke="#d4dee6"/>
 <rect x="610" y="562" width="252" height="38" rx="7" fill="#245891" stroke="none"/>
 <text x="736" y="588" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">GPU Worker 节点</text>
-<text x="736" y="634" fill="#245891" font-size="19" font-weight="650" text-anchor="middle">Actor 专属进程</text>
-<text x="736" y="661" fill="#475e72" font-size="16" font-weight="500" text-anchor="middle">读取 MP4、运行模型</text>
+<text x="736" y="634" fill="#245891" font-size="19" font-weight="650" text-anchor="middle">两个模型 Actor</text>
+<text x="736" y="661" fill="#475e72" font-size="16" font-weight="500" text-anchor="middle">粗标与精标各读原片</text>
 <rect x="611" y="675" width="250" height="38" rx="6" fill="#e8eff4" stroke="none"/>
 <text x="736" y="700" fill="#132f43" font-size="16" font-weight="550" text-anchor="middle">raylet  +  对象存储</text>
 <text x="30" y="770" fill="#132f43" font-size="20" font-weight="700" text-anchor="start">04    部署与存储 · 提供运行条件</text>
@@ -86,7 +91,7 @@
 <text x="50" y="856" fill="#475e72" font-size="18" font-weight="500" text-anchor="start">本地、服务器，或 Kubernetes</text>
 <text x="50" y="887" fill="#475e72" font-size="16" font-weight="500" text-anchor="start">使用 Kubernetes 时可由 KubeRay 管理</text>
 <text x="480" y="823" fill="#132f43" font-size="19" font-weight="700" text-anchor="start">共享持久存储</text>
-<text x="480" y="856" fill="#475e72" font-size="18" font-weight="500" text-anchor="start">原始 MCAP、MP4、时间映射、标注</text>
+<text x="480" y="856" fill="#475e72" font-size="18" font-weight="500" text-anchor="start">MCAP、MP4、时间映射、粗标、精标</text>
 <text x="480" y="887" fill="#475e72" font-size="16" font-weight="500" text-anchor="start">示例中，各进程按地址直接读写文件</text>
 <path d="M30 938 L870 938" stroke="#d4dee6" stroke-width="1.6" />
 <text x="30" y="972" fill="#07766c" font-size="17" font-weight="700" text-anchor="start">读图提示</text>

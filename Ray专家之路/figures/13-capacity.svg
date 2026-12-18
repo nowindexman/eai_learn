@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="469" viewBox="0 0 900 469" role="img" aria-labelledby="title desc">
 <title id="title">128 卡集群容量分配</title>
-<desc id="desc">五台在线，一台周转，两台离线，八台用于同步训练。</desc>
+<desc id="desc">五台在线，一台周转，两台离线分别提供合计五卡粗标和十一卡精标，八台用于同步训练。</desc>
 <!-- 图中所有文字与几何标记均使用本地矢量元素。 -->
 <g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
 <rect x="0" y="0" width="900" height="469" rx="16" fill="#f6f9fb" stroke="none"/>
@@ -75,18 +75,18 @@
 <rect x="635" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
 <rect x="662" y="142" width="96" height="93" rx="9" fill="#475e72" stroke="none"/>
 <text x="710" y="171" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">H07</text>
-<text x="710" y="198" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">离线</text>
-<rect x="670" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
-<rect x="680" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
-<rect x="690" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
-<rect x="700" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
-<rect x="710" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
+<text x="710" y="198" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">粗5 精3</text>
+<rect x="670" y="212" width="7" height="11" rx="1" fill="#ffbe79" stroke="none"/>
+<rect x="680" y="212" width="7" height="11" rx="1" fill="#ffbe79" stroke="none"/>
+<rect x="690" y="212" width="7" height="11" rx="1" fill="#ffbe79" stroke="none"/>
+<rect x="700" y="212" width="7" height="11" rx="1" fill="#ffbe79" stroke="none"/>
+<rect x="710" y="212" width="7" height="11" rx="1" fill="#ffbe79" stroke="none"/>
 <rect x="720" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
 <rect x="730" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
 <rect x="740" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
 <rect x="767" y="142" width="96" height="93" rx="9" fill="#475e72" stroke="none"/>
 <text x="815" y="171" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">H08</text>
-<text x="815" y="198" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">离线</text>
+<text x="815" y="198" fill="#fff" font-size="17" font-weight="500" text-anchor="middle">精标 8</text>
 <rect x="775" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
 <rect x="785" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
 <rect x="795" y="212" width="7" height="11" rx="1" fill="#fff" stroke="none"/>
@@ -192,6 +192,6 @@
 <rect x="670" y="368" width="11" height="19" rx="3" fill="#245891" stroke="none"/>
 <text x="689" y="384" fill="#132f43" font-size="18" font-weight="600" text-anchor="start">训练 64 卡</text>
 <path d="M33 406 L867 406" stroke="#d4dee6" stroke-width="1.6" />
-<text x="33" y="443" fill="#132f43" font-size="18" font-weight="500" text-anchor="start">在线池失去任意一台主机后，还剩 4 台、32 张卡、8 个已加载模型的副本。</text>
+<text x="33" y="443" fill="#132f43" font-size="18" font-weight="500" text-anchor="start">离线池共 16 卡。橙色的 5 张卡跑模型 1 粗标，其余 11 张卡跑模型 2 精标。</text>
 </g>
 </svg>

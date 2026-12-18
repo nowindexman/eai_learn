@@ -41,13 +41,18 @@
 <rect x="678" y="350" width="177" height="44" rx="10" fill="#e7eff5" stroke="none"/>
 <text x="767" y="378" fill="#142f45" text-anchor="middle" font-size="17" font-weight="650">本地对象存储</text>
 <path d="M569 394v18" fill="none" stroke="#245891" stroke-width="2" marker-end="url(#a245891)" />
-<rect x="481" y="414" width="374" height="45" rx="10" fill="#245891" stroke="none"/>
-<text x="668" y="443" fill="#fff" text-anchor="middle" font-size="18" font-weight="650">Actor 专属进程   ·   视频标注</text>
+<rect x="481" y="414" width="167" height="45" rx="10" fill="#9d511d" stroke="none"/>
+<text x="564" y="443" fill="#fff" text-anchor="middle" font-size="17" font-weight="650">模型 1 · 粗标</text>
+<rect x="689" y="414" width="166" height="45" rx="10" fill="#245891" stroke="none"/>
+<text x="772" y="443" fill="#fff" text-anchor="middle" font-size="17" font-weight="650">模型 2 · 精标</text>
+<path d="M649 437 H686" fill="none" stroke="#9d511d" stroke-width="2" marker-end="url(#a9d511d)" />
+<path d="M564 394 V402 H772 V411" fill="none" stroke="#245891" stroke-width="2" marker-end="url(#a245891)" />
 <path d="M230 460v69" fill="none" stroke="#07766c" stroke-width="2" marker-end="url(#a07766c)" />
-<path d="M668 531 V463" fill="none" stroke="#245891" stroke-width="2" marker-end="url(#a245891)" />
+<path d="M564 531 V463" fill="none" stroke="#9d511d" stroke-width="2" marker-end="url(#a9d511d)" />
+<path d="M772 531 V463" fill="none" stroke="#245891" stroke-width="2" marker-end="url(#a245891)" />
 <text x="245" y="509" fill="#07766c" text-anchor="start" font-size="16" font-weight="600">写入 MP4 和时间映射</text>
-<text x="683" y="509" fill="#245891" text-anchor="start" font-size="16" font-weight="600">读取 MP4</text>
+<text x="590" y="509" fill="#245891" text-anchor="start" font-size="16" font-weight="600">各读同一份 MP4</text>
 <rect x="28" y="532" width="844" height="44" rx="10" fill="#142f45" stroke="none"/>
-<text x="450" y="560" fill="#fff" text-anchor="middle" font-size="18" font-weight="650">共享持久存储    /    MCAP、MP4、时间映射与标注</text>
+<text x="450" y="560" fill="#fff" text-anchor="middle" font-size="18" font-weight="650">共享持久存储    /    MCAP、MP4、时间映射、粗标与精标</text>
 </g>
 </svg>

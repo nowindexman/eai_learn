@@ -19,7 +19,7 @@
 <rect x="244" y="109" width="628" height="66" rx="10" fill="#d9f1eb" stroke="#07766c"/>
 <text x="260" y="149" fill="#07766c" text-anchor="start" font-size="20" font-weight="700">Ray Data</text>
 <text x="397" y="149" fill="#142f45" text-anchor="start" font-size="18" font-weight="650">离线批处理</text>
-<text x="540" y="149" fill="#455e72" text-anchor="start" font-size="17" font-weight="500">给已生成的 MP4 批量打标</text>
+<text x="540" y="149" fill="#455e72" text-anchor="start" font-size="17" font-weight="500">批量粗标，再结合原片精标</text>
 <path d="M199 220 H240" fill="none" stroke="#245891" stroke-width="2" marker-end="url(#a245891)" />
 <rect x="244" y="187" width="628" height="66" rx="10" fill="#fff" stroke="#cfdce5"/>
 <text x="260" y="227" fill="#245891" text-anchor="start" font-size="20" font-weight="700">Ray Train</text>
@@ -34,7 +34,7 @@
 <rect x="244" y="343" width="628" height="66" rx="10" fill="#fff" stroke="#cfdce5"/>
 <text x="260" y="383" fill="#245891" text-anchor="start" font-size="20" font-weight="700">Ray Serve</text>
 <text x="397" y="383" fill="#142f45" text-anchor="start" font-size="18" font-weight="650">在线推理</text>
-<text x="540" y="383" fill="#455e72" text-anchor="start" font-size="17" font-weight="500">接收按需提交的视频标注请求</text>
+<text x="540" y="383" fill="#455e72" text-anchor="start" font-size="17" font-weight="500">按需对原片和粗标重新精标</text>
 <path d="M199 454 H240" fill="none" stroke="#245891" stroke-width="2" marker-end="url(#a245891)" />
 <rect x="244" y="421" width="628" height="66" rx="10" fill="#fff" stroke="#cfdce5"/>
 <text x="260" y="461" fill="#245891" text-anchor="start" font-size="20" font-weight="700">RLlib</text>

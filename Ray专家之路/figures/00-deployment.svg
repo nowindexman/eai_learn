@@ -29,7 +29,7 @@
 <text x="163" y="400" fill="#fff" text-anchor="middle" font-size="22" font-weight="700">Ray</text>
 <text x="163" y="433" fill="#fff" text-anchor="middle" font-size="17" font-weight="500">计算交给谁执行？</text>
 <text x="323" y="400" fill="#142f45" text-anchor="start" font-size="20" font-weight="650">节点注册后，按应用资源需求安排计算</text>
-<text x="323" y="432" fill="#455e72" text-anchor="start" font-size="17" font-weight="500">转码 Task → CPU 进程，标注 Actor → GPU 进程</text>
+<text x="323" y="432" fill="#455e72" text-anchor="start" font-size="17" font-weight="500">转码 Task → CPU，粗标和精标 → 各自的 GPU Actor</text>
 <text x="30" y="489" fill="#455e72" text-anchor="start" font-size="16" font-weight="500">沿图向下读一次启动过程。集群运行后，各层还会根据自己的状态继续调整。</text>
 </g>
 </svg>
