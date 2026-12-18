@@ -1,0 +1,43 @@
+# 阅读示例。目标是隔离的 CPU 测试环境，使用 KubeRay 1.8.0 的 CRD。
+apiVersion: ray.io/v1
+kind: RayCluster
+metadata:
+  name: placement-lab
+spec:
+  rayVersion: "2.61.0"
+  authOptions:
+    mode: token
+  # 固定规模便于先看懂每份资源的来源。
+  enableInTreeAutoscaling: false
+  headGroupSpec:
+    serviceType: ClusterIP
+    rayStartParams:
+      # Head 仍保留容器资源供控制进程和 Driver 使用。
+      num-cpus: "0"
+      dashboard-host: "0.0.0.0"
+    template:
+      metadata:
+        annotations:
+          cluster-autoscaler.kubernetes.io/safe-to-evict: "false"
+      spec:
+        containers:
+          - name: ray-head
+            image: rayproject/ray:2.61.0-py312-cpu
+            resources:
+              requests: {cpu: "2", memory: 4Gi}
+              limits: {cpu: "2", memory: 4Gi}
+  workerGroupSpecs:
+    - groupName: cpu
+      replicas: 2
+      minReplicas: 2
+      maxReplicas: 2
+      rayStartParams: {}
+      template:
+        spec:
+          containers:
+            - name: ray-worker
+              image: rayproject/ray:2.61.0-py312-cpu
+              # 每个 Worker Pod 向 Ray 提供两个逻辑 CPU。
+              resources:
+                requests: {cpu: "2", memory: 4Gi}
+                limits: {cpu: "2", memory: 4Gi}

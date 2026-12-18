@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>八张 GPU，为什么排队？ · Ray 专家之路</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f4;color:#142e36;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:1060px;margin:auto;padding:48px 24px}h1{margin:4px 0;font-size:clamp(26px,4vw,43px);letter-spacing:-1px}p{margin:8px 0 18px}small,footer{color:#526870}b{font-weight:650}
+.eyebrow{font:600 13px monospace;color:#126250;letter-spacing:2px}.card{padding:24px;background:white;border:1px solid #d5e1df;border-radius:16px}
+.grid{display:grid;grid-template-columns:300px 1fr;gap:16px;margin:18px 0}button,select{border:1px solid #bdcfca;padding:9px 13px;font:inherit;border-radius:9px;background:white;color:inherit;cursor:pointer}button:hover,button:focus-visible{border-color:#08785f;background:#e3f5ee}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}label{display:block;margin-bottom:20px}select,input{display:block;width:100%;margin-top:8px;accent-color:#097662}output{float:right;font-weight:700;color:#005543;font-family:monospace}h2{font-size:21px;margin:0 0 12px}
+.row{background:#f3f7f6;padding:13px 16px;border-radius:10px;margin:10px 0}.slots{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;margin-top:8px}.slot{background:#d8e4e3;color:#456060;border-radius:6px;text-align:center;font:600 13px/34px monospace}.used{background:#136a60;color:white}
+.verdict{padding:18px 20px;border-radius:12px;background:#dff6ed;color:#064f42;margin:18px 0 0}.bad{background:#fff1db;color:#813e07}.verdict p{margin:0}footer{font-size:14px}a{color:#126250} @media(max-width:720px){main{padding:24px 14px}.grid{grid-template-columns:1fr}.card{padding:16px}.row{padding:9px}.slots{gap:3px}}
+</style>
+<main>
+<div class="eyebrow">RAY CORE　/　05</div>
+<h1>八张 GPU，为什么排队？</h1>
+<p>先猜结果，再改一个条件。每个资源包必须完整落到一个 Ray 节点上。</p>
+<div class="presets" id="cases">
+<button>单个八卡包</button><button>两组四卡</button><button>严格分散八份</button><button>总量够，放不下</button>
+</div>
+<div class="grid">
+<section class="card">
+<label>节点数 <output id="on"></output><input id="n" type="range" min="1" max="8" value="2"></label>
+<label>每节点空闲 GPU <output id="oc"></output><input id="c" type="range" min="1" max="8" value="4"></label>
+<label>资源包数量 <output id="ob"></output><input id="b" type="range" min="1" max="16" value="1"></label>
+<label>每包 GPU 数 <output id="og"></output><input id="g" type="range" min="1" max="8" value="8"></label>
+<label>策略<select id="strategy"><option>PACK</option><option>SPREAD</option><option>STRICT_PACK</option><option>STRICT_SPREAD</option></select></label>
+<small id="hint"></small>
+</section>
+<section class="card" aria-live="polite">
+<h2 id="title"></h2><div id="nodes"></div>
+<small>灰色为空闲卡。相同编号属于同一个包。整组无法满足时，不做部分预留。</small>
+<div id="verdict" class="verdict"><h2 id="status"></h2><p id="why"></p></div>
+</section></div>
+<footer>只推演同构空闲节点和等大的 GPU 包，假设 CPU、标签与内存都满足。图中是可行方案之一，真实 Ray 还会受其他任务、节点状态与版本影响。 <a href="课程/05-放置组.md">返回第 5 章</a></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+const hints={PACK:"优先用较少节点。",SPREAD:"尽量分到更多节点。",STRICT_PACK:"所有包必须在同一节点。",STRICT_SPREAD:"不同包必须在不同节点。"};
+// 在同构、等大资源包的简化模型中，可以精确计算可容纳包数。
+function plan(n,c,b,g,s){
+ const cap=Math.floor(c/g), rows=Array.from({length:n},()=>[]);
+ let reason="";
+ if(g>c) reason="每包要 "+g+" 张卡，单节点只有 "+c+" 张。加同规格节点也无效。";
+ else if(s==="STRICT_PACK"&&b*g>c) reason="整组必须同节点。需要单节点空闲 "+b*g+" 张卡，或放宽策略。";
+ else if(s==="STRICT_SPREAD"&&b>n) reason="每包需要不同的节点。还缺 "+(b-n)+" 个符合条件的节点。";
+ else if(b*g>n*c) reason="总量就不够，还差 "+(b*g-n*c)+" 张卡。";
+ else if(n*cap<b) reason="每节点只能容纳 "+cap+" 个完整包，共 "+n*cap+" 个。跨节点的零散空卡不能合并。";
+ if(!reason){
+  for(let i=0;i<b;i++){
+   const node=s.endsWith("SPREAD")?i%n:Math.floor(i/cap);
+   for(let j=0;j<g;j++)rows[node].push(i+1);
+  }
+ }
+ return {rows,reason};
+}
+function draw(){
+ const [n,c,b,g]=["n","c","b","g"].map(k=>{el("o"+k).value=el(k).value;return Number(el(k).value)});
+ const s=el("strategy").value,{rows,reason}=plan(n,c,b,g,s);
+ el("hint").textContent=hints[s];
+ el("title").textContent="空闲 "+n*c+" 张　/　申请 "+b*g+" 张";
+ el("nodes").innerHTML=rows.map((row,i)=>'<div class="row"><b>节点 '+(i+1)+'</b>　'+row.length+' / '+c+'<div class="slots">'+Array.from({length:c},(_,j)=>'<span class="slot '+(row[j]?'used':'')+'">'+(row[j]?'#'+row[j]:'·')+'</span>').join("")+'</div></div>').join("");
+ el("verdict").className="verdict"+(reason?" bad":"");
+ el("status").textContent=reason?"等待资源":"可以整组预留";
+ el("why").textContent=reason||"使用 "+rows.filter(r=>r.length).length+" 个节点，还剩 "+(n*c-b*g)+" 张空卡。试试只改变策略。";
+}
+// 每个预设只改变资源形状或约束，便于比较。
+const cases=[[2,4,1,8,"PACK"],[2,4,2,4,"STRICT_SPREAD"],[2,4,8,1,"STRICT_SPREAD"],[3,4,4,3,"PACK"]];
+document.querySelectorAll("button").forEach((button,i)=>button.onclick=()=>{
+ ["n","c","b","g","strategy"].forEach((k,j)=>el(k).value=cases[i][j]);draw();
+});
+document.querySelectorAll("input,select").forEach(control=>control.oninput=draw);
+draw();
+</script>
+</html>
